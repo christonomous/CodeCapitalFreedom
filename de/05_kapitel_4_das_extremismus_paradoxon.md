@@ -42,39 +42,18 @@ Schauen wir in die Geschichtsbücher – das Muster ist immer identisch:
 
 ---
 
-## 3. Die Mechanik des Populismus: Das belagerte Gehirn
+## 3. Die Lösung: Den Nährboden austrocknen – jenseits der Politik
 
-Warum fallen Menschen in Krisenzeiten so leicht auf Demagogen herein?
-
-Erinnern wir uns an die Erkenntnis aus **Kapitel 1**: Steht ein Mensch unter materieller Existenzangst, verliert er messbare kognitive Bandbreite. Das Gehirn schaltet in das primitive Stammhirn-Muster: *Angriff oder Flucht*.  
-In diesem Modus kann der Verstand komplexe, differenzierte Zusammenhänge nicht mehr verarbeiten. Er sehnt sich nach **Eindeutigkeit, Sicherheit und einem Schuldigen**.
-
-Und genau hier docken Populisten von links wie von rechts mit chirurgischer Präzision an:
-
-| Politischer Rand | Das Narrativ für das verängstigte Gehirn | Das Feindbild |
-| :--- | :--- | :--- |
-| **Extrem Links** | *„Das System ist manipuliert. Wenn es dir schlecht geht, liegt es daran, dass die Milliardäre und Konzerne dir alles weggenommen haben.“* | Die „Elite da oben“ / Das Kapital |
-| **Extrem Rechts** | *„Unsere Gemeinschaft wird zerstört. Wenn es dir schlecht geht, liegt es daran, dass Fremde, Minderheiten oder fremde Mächte uns ausnutzen.“* | Die „Fremden von außen“ / Minderheiten |
-
-Beide Narrative sind extrem erfolgreich, weil sie auf einem **echten Schmerz** aufbauen: Dem Gefühl von Hilflosigkeit, Ungerechtigkeit und erpressbarem Ausgeliefertsein.
-
----
-
-## 4. Die Lösung: Den Nährboden austrocknen
-
-Wer Extremismus bekämpfen will, indem er Redeverbote erteilt oder moralische Appelle an die Wähler richtet, verhält sich wie ein Arzt, der das Fieber eines Patienten durch Anschreien senken will.
+Wer Extremismus bekämpfen will, indem er moralische Appelle an die Wähler richtet, verhält sich wie ein Arzt, der das Fieber eines Patienten durch Anschreien senken will.
 
 Man besiegt das Fieber nicht, indem man das Thermometer zerbricht.  
 **Man besiegt das Fieber, indem man die Infektion heilt.**
 
 > **Die Infektion unserer Gesellschaft ist die fundamentale Existenzangst.**
 
-Wenn ein Mensch durch ein automatisiertes, dezentrales Fundament im Hintergrund weiß, dass er und seine Familie unantastbar abgesichert sind – dass Nahrung, Wohnen und Würde garantiert sind, ganz gleich welche Krise tobt:
-* Verliert das Schüren von Fremdenhass seine emotionale Durchschlagskraft, weil niemand mehr Angst vor Verdrängung haben muss.
-* Verliert der Ruf nach gewaltsamen Systemumstürzen seinen Reiz, weil Wohlstand nicht mehr das exklusive Privileg einer Oligarchie ist.
-* Kann die politische Mitte wieder sachlich, vernunftbegabt und zukunftsorientiert diskutieren, anstatt von der Panik der Wähler vor sich hergetrieben zu werden.
+Wenn ein Mensch durch ein automatisiertes, marktbasiertes Fundament im Hintergrund weiß, dass er und seine Familie abgesichert sind – ohne auf politische Mehrheiten oder ein staatlich finanziertes Grundeinkommen warten zu müssen –, verliert die Angst ihre Macht.
 
-Wahre Demokratie braucht angstfreie Bürger. Und um den Bürgern ihre Angst zu nehmen, müssen wir verstehen, wie der Blutkreislauf der modernen Welt funktioniert: **das Geld**.
+Die Lösung liegt nicht in politischen Debatten, sondern in der Mechanik der Märkte selbst. Um diese Mechanik zu nutzen, müssen wir zuerst verstehen, wie der Blutkreislauf der modernen Welt funktioniert: **das Geld**.
 
 ---
 

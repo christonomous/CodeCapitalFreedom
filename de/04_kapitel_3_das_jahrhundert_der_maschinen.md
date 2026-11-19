@@ -63,7 +63,7 @@ Wenn die klassische Lohnarbeit als primäre Versorgungsquelle der Menschheit sti
 2. **Dezentral** aufgestellt ist – sodass niemand das System durch Zensur oder Korruption abschalten kann.
 3. **Direkt am Puls der globalen Wertströme** andockt.
 
-Und genau hier kommt der Finanzmarkt ins Spiel. Um ihn für diese Aufgabe zu nutzen, müssen wir jedoch zuerst die Vorurteile ablegen und verstehen, was Geld und Märkte wirklich sind.
+Und genau hier liegt die Lösung für das Grundeinkommens-Problem: **im automatisierten Trading auf den Finanzmärkten**. Um sie für diese Aufgabe zu nutzen, müssen wir jedoch zuerst die Vorurteile ablegen und verstehen, was Geld und Märkte wirklich sind.
 
 ---
 
