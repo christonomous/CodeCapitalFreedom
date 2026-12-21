@@ -72,11 +72,11 @@ This metaphor contains an **uncomfortable yet liberating truth** that most tradi
 > **You cannot eat engine oil.**  
 > Short-term trading by itself does not create new real wealth for eight billion people. **Real wealth is created by the engine—the productive capital of the global economy (equities, bonds, real assets, AI productivity).**
 
-Why do we still need both—**the engine AND intelligent lubricant**?
-* Without access to the **engine** (productive capital), any attempt at a basic income remains a mathematically unscalable zero-sum game.
-* Without open, fair **lubricant** (transparent algorithms, fair market design, automated risk management), big banks and hedge funds siphon off a massive share of returns through fees, information asymmetries, and crisis panic.
+Why do we still need both—**the engine AND active, intelligent trading**?
+* Without access to the **engine** (productive capital), any attempt at a global basic income remains a mathematically unscalable zero-sum game.
+* Without **real, active trading and risk management** (long/short strategies, dynamic exits, fair market design), however, you are completely defenseless whenever a major bubble—such as an overheated AI bubble—bursts. While passive buy-and-hold sits helplessly through a crash, active, rule-based trading can cap risk, exit early, or even profit from falling markets.
 
-The problem with today's financial markets is therefore not their existence. The problem is that both the engine and the lubricant are controlled by a tiny minority.
+The problem with today's financial markets is therefore not their existence. The problem is that both the engine and the sharpest trading tools are controlled by a tiny minority.
 
 ---
 

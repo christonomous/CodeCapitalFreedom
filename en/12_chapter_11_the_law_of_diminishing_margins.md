@@ -46,21 +46,21 @@ Where, after all, do the **tens of trillions of dollars** actually sit that are 
 |                THE BULLETPROOF TWO-PILLAR ARCHITECTURE                  |
 +-------------------------------------------------------------------------+
 
-PILLAR 1: THE ENGINE (Positive-Sum – Scales to Billions)
-   - Global productive capital returns (equities, bonds, AI value creation)
+PILLAR 1: THE SCALABLE CORE (All-Weather Productive Capital)
+   - Global productive capital returns (equities, bonds, real assets)
    - Historically ~4–6% real return p.a. (~$285T liquid capital markets)
-   - Not a zero-sum game: wealth grows alongside real productivity
+   - Positive-sum engine: scales to millions and billions of people
                                  +
-PILLAR 2: THE NERVOUS SYSTEM (Code, Algorithms & Fair Market Design)
-   - Law of diminishing margins (Delta P -> 0) does NOT kill returns;
-     it crushes WALL STREET'S PARASITIC EXTRACTION MARGINS!
-   - Open-source guardrails close the human Behavior Gap (DALBAR)
-   - Counter-cyclical rebalancing, Risk Parity & batch auctions protect
-     against crash panic, front-running, and excessive fees
+PILLAR 2: THE ACTIVE BUBBLE SHIELD (Sharp Long/Short Quant Trading)
+   - Systematic Trend Following (CTAs / Crisis Alpha, Hurst et al. 2017),
+     Mean Reversion & Volatility Harvesting – defends against AI bubbles!
+   - Rigorously validated by local open-source AI (CPCV, Monte Carlo)
+   - Law of diminishing margins (Delta P -> 0) crushes WALL STREET'S
+     PARASITIC EXTRACTION MARGINS toward zero
                                  =
-RESULT: THE PRODUCTIVE CITIZEN DIVIDEND
-   - The real return of the global economy flows nearly frictionlessly
-     to people instead of middlemen and financial oligarchs.
+RESULT: THE CRISIS-RESILIENT CITIZEN DIVIDEND
+   - The real return of the global economy flows nearly frictionlessly to
+     people – actively shielded from bubbles, crash panic, and fee drag.
 ```
 
 ---

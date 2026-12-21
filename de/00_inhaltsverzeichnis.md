@@ -23,7 +23,7 @@
 * [Kapitel 7: Die Stimmen des Kapitals – Der Markt als Preisfindungs-Demokratie](08_kapitel_7_die_stimmen_des_kapitals.md)
 
 ### Teil III: Das Werkzeug der Befreiung – Mathematik, Psychologie & Schutz
-* [Kapitel 8: Waffengleichheit für jedermann – Wie offener Code und faires Marktdesign das Spielfeld nivellieren](09_kapitel_8_waffengleichheit_fuer_jedermann.md)
+* [Kapitel 8: Waffengleichheit für jedermann – Das Skalen-Gesetz des Tradings, Crisis Alpha und echte Quant-Validierung](09_kapitel_8_waffengleichheit_fuer_jedermann.md)
 * [Kapitel 9: Der größte Feind im Spiegel – Das Problem der Gier](10_kapitel_9_der_groesste_feind_im_spiegel_gier.md)
 * [Kapitel 10: Die unsichtbare Infrastruktur – Wenn Technik lautlos, legal und steuerschonend dient](11_kapitel_10_die_unsichtbare_infrastruktur.md)
 

@@ -85,10 +85,11 @@ Institutionell ausgereifte *Hardcoded Guardrails* arbeiten deshalb deutlich inte
                                        v
          =============================================================
          |        INTELLIGENTE SCHUTZLEITPLANKEN (GUARDRAILS)        |
-         |  - Striktes Hebelverbot (Kein Zocker-Modus)               |
+         |  - Pflicht-Paper-Trading & harte Live-Sicherheits-Interlocks
+         |  - Striktes Hebelverbot / feste Max-Drawdown-Budgets      |
          |  - Dynamisches Volatility Targeting & Risikobudgets       |
          |  - Zeitlich gestreute / Batch-Ausführung gegen Front-Run  |
-         |  - Antizyklisches Rebalancing + 12–24 Monats-Cashpuffer   |
+         |  - 12–24 Monats-Cashpuffer für ruhige Entnahmen           |
          =============================================================
                                        |
                                        v
@@ -97,16 +98,30 @@ Institutionell ausgereifte *Hardcoded Guardrails* arbeiten deshalb deutlich inte
                        +-------------------------------+
 ```
 
-### Die vier Säulen des Schutzes:
+### Die fünf Säulen des Schutzes:
 
-1. **Kein Zocker-Modus:**  
-   Hebelprodukte, Einzelaktien-Wetten und manuelle Panik-Knöpfe haben in einer Grundsicherungs-Infrastruktur nichts verloren. Das Risikobudget ist fest im Protokoll bzw. Mandat verankert.
-2. **Dynamisches Risikomanagement statt ausbeutbarer Stop-Losses:**  
+1. **Verpflichtendes Paper-Trading & harte Sicherheits-Interlocks:**  
+   Im Code muss Live-Handel standardmäßig **gesperrt** sein. Erst nachdem eine Strategie alle Validierungs-Gates und eine echte Simulationsphase (*Paper Trading*) bestanden hat, darf sie durch explizite Sicherheits-Freigaben (*Safety Interlocks*) aktiv werden.
+2. **Kein Zocker-Modus:**  
+   Unbegrenzte Hebel, blinde Einzelwetten und manuelle Panik-Knöpfe haben in einer Grundsicherungs-Infrastruktur nichts verloren. Das maximale Risikobudget ist fest im Protokoll verankert.
+3. **Dynamisches Risikomanagement statt ausbeutbarer Stop-Losses:**  
    Statt starrer Preis-Triggers im Orderbuch passen moderne Algorithmen die Gewichtung fließend an die Marktvolatilität an (*Volatility Targeting*) und führen Umschichtungen gestreut oder über Batch-Auktionen aus.
-3. **Ehrliche Ruhe statt Casino-Gamification:**  
+4. **Ehrliche Ruhe statt Casino-Gamification:**  
    Moderne Trading-Apps nutzen Konfetti, Push-Benachrichtigungen und blinkende Rot/Grün-Ticker, um Dopamin und Handelsgebühren zu maximieren. Eine befreiende Oberfläche tut das Gegenteil: Sie verheimlicht keine normalen Marktschwankungen (Transparenz ist Pflicht!), stellt aber langfristige Tragfähigkeit, Entnahmepuffer und Ruhe in den Mittelpunkt statt Sekunden-Hektik.
-4. **Abkühlungs-Puffer (*Cooling-Off*):**  
+5. **Abkühlungs-Puffer (*Cooling-Off*):**  
    Ein digitaler Treuhänder, der vor impulsiven Panik-Auszahlungen eine bewusste Bedenkzeit schaltet, rettet Anleger im Crash vor ihrem schlimmsten Feind – dem eigenen Adrenalin.
+
+---
+
+## 4. Praxis-Schutzschild: Der 60-Sekunden-Anti-Scam-Check
+
+Weil dieses Buch Menschen ermutigt, die Finanzmärkte und offene Algorithmen zu verstehen, trägt es auch eine klare Verantwortung: **Schützen Sie sich vor Betrügern, die auf der KI-Trading-Welle reiten!** Sobald ein Angebot auch nur **einen** dieser fünf Punkte erfüllt, schließen Sie die Seite sofort:
+
+1. **Garantierte Monatsrenditen („1–5 % sicher pro Monat“):** An echten Märkten gibt es keine garantierten hohen Monatsrenditen ohne gewaltiges Risiko. Das ist das klassische Muster von Schneeballsystemen.
+2. **Geschlossene Blackbox („Unser geheimer KI-Bot – schick uns einfach dein Geld“):** Seriöse Werkzeuge sind lokal prüfbar, transparent oder streng reguliert – sie verlangen niemals, dass Sie blind Geld an unbekannte Betreiber überweisen.
+3. **Fehlende Stresstests & perfekte Backtest-Kurven:** Wer Ihnen nur eine schnurgerade aufsteigende Vergangenheitskurve ohne Gebühren, ohne Spreads und ohne Out-of-Sample-/Monte-Carlo-Prüfung zeigt, verkauft überoptimiertes *Backtest-Overfitting*.
+4. **Druck, Hebel & Luxus-Marketing:** Sportwagen, Countdown-Timer, Telegram-„Signalgruppen“ und 50x-Hebel zielen ausschließlich auf Ihr Dopamin, nicht auf Ihre Freiheit.
+5. **Kein ehrliches Wort über Drawdowns:** Jede echte Strategie hat Verlustphasen. Wer Verlustphasen verschweigt, lügt.
 
 ---
 

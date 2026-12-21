@@ -23,7 +23,7 @@
 * [Chapter 7: The Voices of Capital – The Market as Price-Discovery Democracy](08_chapter_7_the_voices_of_capital.md)
 
 ### Part III: The Tool of Liberation – Mathematics, Psychology & Protection
-* [Chapter 8: A Level Playing Field for Everyone – How Open Code and Fair Market Design Equalize the Game](09_chapter_8_a_level_playing_field.md)
+* [Chapter 8: A Level Playing Field for Everyone – The Scaling Law of Trading, Crisis Alpha, and Real Quant Validation](09_chapter_8_a_level_playing_field.md)
 * [Chapter 9: The Greatest Enemy in the Mirror – The Problem of Greed](10_chapter_9_the_greatest_enemy_in_the_mirror.md)
 * [Chapter 10: The Invisible Infrastructure – When Technology Quietly, Legally, and Tax-Efficiently Serves](11_chapter_10_the_invisible_infrastructure.md)
 

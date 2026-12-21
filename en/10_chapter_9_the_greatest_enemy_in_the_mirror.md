@@ -85,10 +85,11 @@ Institutionally mature *Hardcoded Guardrails* therefore work far more intelligen
                                        v
          =============================================================
          |             INTELLIGENT PROTOCOL GUARDRAILS               |
-         |  - Strict leverage ban (No gambling mode)                 |
+         |  - Mandatory paper trading & hard live safety interlocks  |
+         |  - Strict leverage ban / hard max-drawdown budgets        |
          |  - Dynamic Volatility Targeting & Risk Budgets            |
          |  - Staggered / Batch execution against front-running      |
-         |  - Counter-cyclical rebalancing + 12–24 month cash buffer |
+         |  - 12–24 month cash buffer for calm withdrawals           |
          =============================================================
                                        |
                                        v
@@ -97,16 +98,30 @@ Institutionally mature *Hardcoded Guardrails* therefore work far more intelligen
                        +-------------------------------+
 ```
 
-### The Four Pillars of Protection:
+### The Five Pillars of Protection:
 
-1. **No Gambling Mode:**  
-   Leveraged derivatives, single-stock bets, and manual panic buttons have no place in a basic-security infrastructure. The risk budget is firmly anchored in the protocol or mandate.
-2. **Dynamic Risk Management Instead of Exploitable Stop-Losses:**  
+1. **Mandatory Paper Trading & Hard Safety Interlocks:**  
+   In code, live execution must be **locked by default**. Only after a strategy clears all validation gates and a real forward simulation (*paper trading*) may explicit safety interlocks unlock live trading.
+2. **No Gambling Mode:**  
+   Excessive leverage, blind single-asset bets, and manual panic buttons have no place in a basic-security infrastructure. The maximum risk budget is firmly anchored in the protocol.
+3. **Dynamic Risk Management Instead of Exploitable Stop-Losses:**  
    Instead of rigid price triggers sitting exposed on an order book, modern algorithms adjust allocations smoothly to market volatility (*Volatility Targeting*) and execute trades staggered over time or via batch auctions.
-3. **Honest Calm Instead of Casino Gamification:**  
+4. **Honest Calm Instead of Casino Gamification:**  
    Modern trading apps use confetti, push notifications, and flashing red/green tickers to maximize dopamine and trading fees. A liberating interface does the opposite: it never hides normal market fluctuations (transparency is mandatory!), but puts long-term sustainability, withdrawal buffers, and calm at the center instead of second-by-second frenzy.
-4. **Cooling-Off Buffers:**  
+5. **Cooling-Off Buffers:**  
    A digital trustee that inserts a deliberate cooling-off delay before impulsive panic withdrawals saves investors during a crash from their worst enemy—their own adrenaline.
+
+---
+
+## 4. Practical Shield: The 60-Second Anti-Scam Check
+
+Because this book encourages people to understand financial markets and open algorithms, it also carries a clear duty: **protect yourself from scammers riding the AI-trading hype!** If any offer trips even **one** of these five red flags, close the tab immediately:
+
+1. **Guaranteed Monthly Returns ("1–5% safe every month"):** Real markets do not pay guaranteed high monthly returns without massive hidden risk. That is the classic signature of Ponzi schemes.
+2. **Closed Black Box ("Our secret AI bot—just send us your money"):** Serious tools are locally verifiable, transparent, or strictly regulated—they never ask you to wire funds blindly to unknown operators.
+3. **Missing Stress Tests & Flawless Backtest Curves:** Anyone showing you a straight upward historical line without real fees, spreads, or out-of-sample/Monte Carlo testing is selling curve-fitted *backtest overfitting*.
+4. **Urgency, Leverage & Luxury Marketing:** Sports cars, countdown timers, Telegram "signal groups," and 50x leverage target your dopamine, not your freedom.
+5. **No Honest Word About Drawdowns:** Every real strategy experiences losing periods. Anyone hiding drawdowns is lying.
 
 ---
 

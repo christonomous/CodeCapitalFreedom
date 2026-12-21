@@ -72,11 +72,11 @@ Diese Metapher enthält eine **unbequeme, aber befreiende Wahrheit**, die viele 
 > **Man kann kein Motoröl essen.**  
 > Kurzfristiges Trading allein erschafft keinen neuen realen Wohlstand für acht Milliarden Menschen. **Den realen Wohlstand erschafft der Motor – das produktive Kapital der Weltwirtschaft (Aktien, Anleihen, reale Werte, KI-Produktivität).**
 
-Warum brauchen wir trotzdem beide – **Motor UND intelligentes Schmiermittel**?
-* Ohne Zugang zum **Motor** (Produktivkapital) bleibt jeder Versuch eines Grundeinkommens ein mathematisch nicht skalierbares Nullsummenspiel.
-* Ohne offenes, faires **Schmiermittel** (transparente Algorithmen, faires Marktdesign, automatisches Risikomanagement) schöpfen Großbanken und Hedgefonds einen riesigen Teil der Erträge über Gebühren, Informationsvorsprünge und Krisen-Panik ab.
+Warum brauchen wir trotzdem beide – **Motor UND aktives, intelligentes Trading**?
+* Ohne Zugang zum **Motor** (Produktivkapital) bleibt jeder Versuch eines globalen Grundeinkommens ein mathematisch nicht skalierbares Nullsummenspiel.
+* Ohne **echtes, aktives Trading und Risikomanagement** (Long/Short-Strategien, dynamische Ausstiege, faires Marktdesign) ist man jedoch jeder platzenden Blase – etwa einer überhitzten KI-Blase – schutzlos ausgeliefert. Während passives Buy-and-Hold im Crash hilflos zusieht, kann aktives, regelbasiertes Trading Risiken kappen, frühzeitig aussteigen oder sogar an fallenden Märkten verdienen.
 
-Das Problem an den heutigen Finanzmärkten ist also nicht ihre Existenz. Das Problem ist, dass sowohl der Motor als auch das Schmiermittel von einer kleinen Minderheit kontrolliert werden.
+Das Problem an den heutigen Finanzmärkten ist also nicht ihre Existenz. Das Problem ist, dass sowohl der Motor als auch die schärfsten Trading-Werkzeuge von einer kleinen Minderheit kontrolliert werden.
 
 ---
 

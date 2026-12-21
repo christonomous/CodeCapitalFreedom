@@ -96,6 +96,10 @@ This bibliography serves the scientific and factual verifiability of all data, s
   Zuckerman, Gregory (2019): *The Man Who Solved the Market: How Jim Simons Launched the Quant Revolution*. New York: Portfolio / Penguin Random House.
 * **Fair Market Design Against Latency Arbitrage (*Frequent Batch Auctions*):**  
   Budish, Eric; Cramton, Peter; Shim, John (2015): *"The High-Frequency Trading Arms Race: Frequent Batch Auctions as a Market Design Response"*. In: **The Quarterly Journal of Economics**, Vol. 130, No. 4, pp. 1547–1621.
+* **136-Year Evidence on Systematic Trend-Following (*Crisis Alpha*, 1880–2016):**  
+  Hurst, Brian; Ooi, Yao Hua; Pedersen, Lasse Heje (2017): *"A Century of Evidence on Trend-Following Investing"*. In: **The Journal of Portfolio Management**, Vol. 44, No. 1, pp. 15–29.
+* **Institutional Quant Validation Against Backtest Overfitting (*CPCV, Purging & Embargoing*):**  
+  López de Prado, Marcos (2018): *Advances in Financial Machine Learning*. Hoboken: John Wiley & Sons.
 
 ---
 

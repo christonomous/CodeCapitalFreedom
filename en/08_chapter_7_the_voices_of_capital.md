@@ -67,7 +67,7 @@ Imagine all 787 visitors at Galton's county fair had copied the exact same flawe
 
 The exact same rule applies to algorithms in financial markets:
 * **The danger of monoculture:** If millions of people run the exact same rigid monolithic bot with identical signals, their votes are 100% correlated. That does not produce wisdom of crowds—it produces **herding and flash-crash risk** (as seen in the 1987 "Portfolio Insurance" crash or the August 2007 "Quant Quake").
-* **The solution—ecosystem diversity:** A stable, democratic financial system therefore needs **no single monolithic model**, but an **open ecosystem of diverse, uncorrelated strategies**—combined with broad, decentralized capital ownership (through individual portfolios, cooperatives, and citizen funds) that actually restores weight to ordinary people's ballots.
+* **The solution—ecosystem diversity via local AI research agents:** A stable, democratic financial system therefore needs **no single monolithic model**, but an **open ecosystem of diverse, uncorrelated strategies**. This is precisely where modern, locally running open-source AI agents unlock a new era: instead of millions of people running the exact same rigid copy-paste bot, countless users can develop individual, rigorously validated strategies across different markets, timeframes, and risk profiles—combined with broad, decentralized capital ownership that restores real weight to ordinary citizens' votes.
 
 The key therefore does not lie in everyone studying economics—but in understanding the rules by which algorithms can truly level the playing field instead of walking straight into Wall Street's traps.
 

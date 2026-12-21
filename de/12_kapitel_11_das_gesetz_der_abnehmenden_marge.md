@@ -46,21 +46,21 @@ Denn wo liegen tatsächlich die **Dutzenden Billionen Dollar**, die Jahr für Ja
 |             DIE KUGELSICHERE 2-SÄULEN-ARCHITEKTUR                       |
 +-------------------------------------------------------------------------+
 
-SÄULE 1: DER MOTOR (Positivsummenspiel – skaliert auf Milliarden)
-   - Globale Produktivkapital-Erträge (Aktien, Anleihen, KI-Wertschöpfung)
+SÄULE 1: DER SKALIERBARE KERN (All-Weather-Produktivkapital)
+   - Globale Produktivkapital-Erträge (Aktien, Anleihen, reale Werte)
    - Historisch ca. 4–6 % Realrendite p.a. (~285 Bio. USD liquide Märkte)
-   - Kein Nullsummenspiel: Wohlstand wächst mit der realen Produktivität
+   - Positivsummenspiel: skaliert auf Millionen und Milliarden Menschen
                                  +
-SÄULE 2: DAS NERVENSYSTEM (Code, Algorithmen & Faires Marktdesign)
-   - Gesetz der abnehmenden Marge (Delta P -> 0) tötet NICHT die Rendite,
-     sondern schrumpft die PARASITÄREN EXTRAKTIONSMARGEN der Wall Street!
-   - Open-Source-Guardrails schließen den menschlichen Behavior Gap (DALBAR)
-   - Antizyklisches Rebalancing, Risk Parity & Batch-Auktionen schützen
-     vor Crash-Panik, Front-Running und Gebühren-Raubbau
+SÄULE 2: DER AKTIVE BLASENSCHUTZ (Scharfes Long/Short-Quant-Trading)
+   - Systematische Trendfolge (CTAs / Crisis Alpha nach Hurst et al. 2017),
+     Mean Reversion & Volatility Harvesting – schützt vor KI-Blasen & Crashs!
+   - Streng validiert durch lokale Open-Source-KI (CPCV, Monte Carlo)
+   - Gesetz der abnehmenden Marge (Delta P -> 0) schrumpft die
+     PARASITÄREN EXTRAKTIONSMARGEN der Wall Street gegen null
                                  =
-RESULTAT: DIE PRODUKTIVE BÜRGER-DIVIDENDE
-   - Der reale Ertrag der Weltwirtschaft fließt nahezu verlustfrei
-     an die Menschen statt an Mittelsmänner und Finanzoligarchen.
+RESULTAT: DIE KRISENFESTE BÜRGER-DIVIDENDE
+   - Der reale Ertrag der Weltwirtschaft fließt nahezu verlustfrei an die
+     Menschen – aktiv geschützt gegen Blasen, Crash-Panik und Gebührenraub.
 ```
 
 ---

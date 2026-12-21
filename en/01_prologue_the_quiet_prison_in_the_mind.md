@@ -39,7 +39,7 @@ This book dares to propose a thesis that at first glance sounds provocative, off
 Not because we should all become reckless gamblers or day traders on the stock exchange—on the contrary, short-term gambling is a mathematical trap for the vast majority of people.  
 Rather, because the wealth of the AI era is migrating relentlessly from wage labor into the capital markets. Until now, those markets and their most powerful algorithms have been controlled almost exclusively by a tiny group of mega-banks, hedge funds, and major shareholders. Yet with modern technology—open-source code, AI-assisted risk management, fair market design, and collective capital infrastructure—we can rebuild this machine so that it no longer enriches only a few, but becomes a silent, automated foundation for the freedom of all humanity.
 
-This book makes no empty promises and sells no fairy-tale returns. It takes you on a sober, evidence-based journey—from the psychology of fear through the hidden mathematics of markets to the toughest counterquestions (starting capital, inflation, regulation) and a realistic architecture for a free society.
+This book makes no empty promises and sells no fairy-tale returns. A Universal Basic Income is not a magic trick conjured overnight from a single bot—it is the **societal North Star on the horizon**. The concrete bridge toward it starts right here and now: with an open, scientific **A-to-Z framework** that pulls ordinary people out of the *retail trap*, shields them from scams and greed, and shows how to build a personal financial foundation step by step—all the way through the toughest counterquestions (starting capital, inflation, regulation) to a realistic architecture for a free society.
 
 ---
 

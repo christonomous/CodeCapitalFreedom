@@ -87,28 +87,28 @@ Above all, the startup had one fatal systemic design flaw: **it only worked if E
 
 ---
 
-## 4. The Birth of the Trojan Horse: From Protest to Architecture
+## 4. The Birth of the Trojan Horse: "I Have to Help Myself"
 
-The failure of Ecosis was painful, but it was the most healing lesson of my life.
+The failure of Ecosis was painful, but it was the most healing lesson of my life. For more than a decade I had studied Universal Basic Income intensely—and eventually I faced an uncomfortable truth: **the way it is debated politically today, it simply does not work. Nobody is coming to save me. I have to help myself.**
 
-I stayed awake at night studying the markets. I absorbed everything I could find about trading, market dynamics, portfolio theory, probability theory, and quantitative algorithms. I learned under my own steam, line by line, night after night.
+So I returned to what had always fascinated me: real financial markets and **active trading**. Above all, I was determined not to fall into the classic **retail trap**—that labyrinth of YouTube indicators, curve-fitted backtests, and blind gambling where almost all retail traders lose their money. I stayed awake at night studying market dynamics, risk management, and institutional quant research, and began building a genuine end-to-end **A-to-Z framework** for myself—from hypothesis and brutal stress-testing to ongoing risk control.
 
-And suddenly a realization struck me like lightning:
+And right in the middle of that work, the **bridge** emerged between my personal self-help and my ten-year dream of basic income:
 
-> **What if we use and evolve a financial infrastructure that is completely independent of whether everyone joins in immediately?**  
-> An open, mathematically disciplined system that helps the **individual** today move onto the right side of $r > g$—  
-> and **IF** communities and whole societies join in over time, even better: it grows into a viable, democratic capital foundation for everyone!
+> **Societal basic income remains the grand North Star—yet the real, walkable bridge toward it begins with an open, honest A-to-Z tool against the retail trap: something that helps the individual protect themselves today independent of politics—and that, scaled honestly, paves the way toward a democratic capital foundation for everyone.**
 
-Along the way I quickly learned a second, crucial lesson: not every romantic trading idea survives hard mathematics. Short-term gambling does not solve humanity's problem—**systematic, algorithmically protected access to global capital and risk premia very well can.**
+Along the way I quickly learned two equally tough and liberating truths:
+1. **Why real, active trading matters:** Blindly "buying an equity index and waiting ten years" protects no one when a major bubble—such as an overheated AI bubble—bursts. Anyone who wants to live off their capital continuously needs **sharp, rule-based strategies** that actively manage risk and exit or switch direction in time.
+2. **Why the mathematics must stay honest:** Gut-feeling short-term gambling ruins almost everyone—and pure intraday scalping does not scale endlessly to eight billion people. A system built for everyone must therefore combine **active, rigorously validated quant trading** (as a shield against bubbles and crises) with the **scalable productive capital of the global economy**!
 
 Such a system must accomplish two things:
-1. **Benefit the individual today:** Through open code, strict risk guardrails, and eliminating costly middlemen, it protects capital from inflation, panic, and greed—and builds real independence step by step.
-2. **Scale for the collective:** The more people participate in the world's productive capital through transparent, regulated, and cooperative structures, the more the extractive power of individual financial oligarchs shrinks.
+1. **Help the individual today:** Through open, locally verifiable code, active risk control, and hard guardrails, it enables genuine self-help right now—independent of political majorities.
+2. **Scale for the collective:** The more people participate through transparent, regulated, and scalable multi-strategy structures, the more the extractive power of individual financial oligarchs shrinks.
 
 Along this long road, I left my naive ideology behind. I am no longer a left-wing dreamer and no blind speculator.  
 I seek—and work out together with you in this book—a **sober, factual, mathematically verifiable solution for the world we actually live in**.
 
-That is the **Trojan Horse of Capital**: we do not fight the system with slogans; we use its own incorruptible logic—the compounding of productive capital and the discipline of open code—to free people from dependency step by step.
+That is the **Trojan Horse of Capital**: we do not fight the system with slogans; we use its own incorruptible logic—active, scientifically validated strategies, the compounding of productive capital, and the discipline of open code—to free ourselves from dependency step by step.
 
 ---
 
