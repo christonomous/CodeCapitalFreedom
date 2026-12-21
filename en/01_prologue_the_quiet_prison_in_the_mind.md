@@ -25,21 +25,21 @@ But what if this dogma is one of the greatest misconceptions in human history?
 
 ### The Paradox of Our Era
 
-We live in an age of breathtaking abundance. Artificial intelligence composes music, writes software, and diagnoses diseases more accurately than physicians. Robots build cars; algorithms steer logistics chains around the globe. Humanity's productivity has never been as gigantic as it is today.
+We live in an age of breathtaking abundance—and at the same time in a deeply split, **K-shaped economy**. Artificial intelligence composes music, writes software, and assists physicians with diagnoses. Robots build cars; algorithms steer logistics chains around the globe. Humanity's productivity has never been as gigantic as it is today.
 
 And yet we face a grotesque absurdity:  
-Although machines are taking more and more work off our hands, people do not have more freedom—they have more fear. Fear of losing their jobs, fear of social decline, fear of a future in which they are no longer "needed."
+While assets, corporate profits, and capital markets race from one record to the next, more and more ordinary people do not have more freedom—they have more fear. Fear of losing their jobs, fear of social decline, fear of a future in which their labor is no longer "needed."
 
 ### The Key in the Most Unexpected Place
 
-This book dares to propose a thesis that at first glance sounds crazy, offensive, or impossible:
+This book dares to propose a thesis that at first glance sounds provocative, offensive, or impossible:
 
-> **The key to our liberation lies precisely where most people suspect the root evil of our world—in the algorithmic financial market.**
+> **The key to our liberation lies precisely where most people suspect the root evil of our world—in the global capital and financial markets, democratized through open code.**
 
-Not because we should all become reckless gamblers or day traders on the stock exchange.  
-Rather, because the global financial system is in truth not a casino, but a gigantic computing machine. A machine that until now has been controlled almost exclusively by a tiny group of mega-banks, hedge funds, and billionaires—but which we can reprogram with modern technology (AI, open-source code, and mathematical precision) into a silent, automated foundation for the common good of all humanity.
+Not because we should all become reckless gamblers or day traders on the stock exchange—on the contrary, short-term gambling is a mathematical trap for the vast majority of people.  
+Rather, because the wealth of the AI era is migrating relentlessly from wage labor into the capital markets. Until now, those markets and their most powerful algorithms have been controlled almost exclusively by a tiny group of mega-banks, hedge funds, and major shareholders. Yet with modern technology—open-source code, AI-assisted risk management, fair market design, and collective capital infrastructure—we can rebuild this machine so that it no longer enriches only a few, but becomes a silent, automated foundation for the freedom of all humanity.
 
-This book takes you on a journey from the psychology of fear through the hidden mathematics of capital to a tangible, proven solution for a free society.
+This book makes no empty promises and sells no fairy-tale returns. It takes you on a sober, evidence-based journey—from the psychology of fear through the hidden mathematics of markets to the toughest counterquestions (starting capital, inflation, regulation) and a realistic architecture for a free society.
 
 ---
 

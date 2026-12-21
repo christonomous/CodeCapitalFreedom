@@ -11,15 +11,15 @@ Bevor wir darüber sprechen können, wie wir das Finanzsystem nutzen, um Freihei
 **Was ist Geld eigentlich?**
 
 Die meisten Menschen verknüpfen Geld mit physischen Dingen: Papierscheinen im Portemonnaie, glänzenden Goldmünzen im Tresor oder Zahlen auf dem Bankauszug.  
-Doch in seinem tiefsten Wesen ist Geld weder Gold noch Papier. 
+Doch in seinem tiefsten Wesen ist Geld weder Gold noch Papier.
 
-> **Geld ist ein Kommunikationsprotokoll.** Es ist die genialste Sprache, die die Menschheit je erfunden hat, um Vertrauen über Raum und Zeit hinweg zu transportieren.
+> **Geld ist ein Kommunikationsprotokoll.** Es ist die genialste Sprache, die die Menschheit je erfunden hat, um Vertrauen und wirtschaftliche Ansprüche über Raum und Zeit hinweg zu transportieren.
 
 ### Das Gedankenexperiment der Inseln
-Stellen Sie sich vor, Sie leben auf einer abgelegenen Insel und bauen Äpfel an. Auf der Nachbarinsel baut jemand Boote. Sie möchten ein Boot haben, aber der Bootsbauer will Ihre Äpfel nicht – er verträgt kein Obst, sondern braucht dringend Fisch. 
+Stellen Sie sich vor, Sie leben auf einer abgelegenen Insel und bauen Äpfel an. Auf der Nachbarinsel baut jemand Boote. Sie möchten ein Boot haben, aber der Bootsbauer will Ihre Äpfel nicht – er verträgt kein Obst, sondern braucht dringend Fisch.  
 Im reinen Tauschhandel (*Barter-Ökonomie*) bricht der Handel sofort zusammen. Sie müssten erst mühsam einen Fischer finden, der Ihre Äpfel will, um mit dessen Fisch das Boot zu kaufen.
 
-Geld löst dieses Problem der *Koinzidenz der Wünsche*: Es fungiert als universeller Speicher für geleistete Arbeit. Wenn Sie Ihre Äpfel gegen Geld verkaufen, erhalten Sie eine Quittung der Gesellschaft, die besagt: *„Dieser Mensch hat der Gemeinschaft einen Wert bereitgestellt und hat nun das Recht, zu einem beliebigen Zeitpunkt an einem beliebigen Ort einen gleichwertigen Wert von anderen einzufordern.“*
+Geld löst dieses Problem der *Koinzidenz der Wünsche*: Es fungiert als universeller Speicher für geleisteten Wert. Wenn Sie Ihre Äpfel gegen Geld verkaufen, erhalten Sie eine Quittung der Gesellschaft, die besagt: *„Dieser Mensch hat der Gemeinschaft einen Wert bereitgestellt und hat nun das Recht, zu einem beliebigen Zeitpunkt an einem beliebigen Ort einen gleichwertigen Wert von anderen einzufordern.“*
 
 ---
 
@@ -29,25 +29,25 @@ Die Geschichte des Geldes ist die Geschichte seiner Entmaterialisierung:
 1. **Warengeld:** Muscheln, Salz, Vieh (schwer zu transportieren, verdirbt).
 2. **Metallgeld:** Gold und Silber (dauerhaft, aber schwer, unsicher beim Transport über Kontinente).
 3. **Papiergeld:** Urkunden über hinterlegtes Gold (leichter, aber abhängig von staatlichen Emittenten).
-4. **Digitales Geld:** Bits und Bytes in Datenbanken.
+4. **Digitales Giralgeld:** Bits und Bytes in Datenbanken von Geschäfts- und Zentralbanken.
 
-Heute existiert über **97 % des weltweiten Geldes** überhaupt nicht mehr physisch. Es sind reine Informations-Einträge in global vernetzten Rechnerzentren. Wenn Sie mit Ihrer Debitkarte im Supermarkt bezahlen, wird kein einziger Geldschein bewegt – es werden lediglich ein paar Bits von einem Server zu einem anderen übertragen.
+Wie die **Bank of England** in ihrem vielzitierten Grundlagenbericht *„Money creation in the modern economy“* (2014) darlegte, existiert in modernen Volkswirtschaften über **90 % des Geldes** – in Großbritannien rund **97 %** – überhaupt nicht mehr physisch als Bargeld, sondern ausschließlich als elektronische Datenbank-Einträge (Giralgeld auf Bankkonten). Wenn Sie mit Ihrer Debitkarte im Supermarkt bezahlen, wird kein einziger Geldschein bewegt – es werden lediglich digitale Buchungssätze zwischen Servern aktualisiert.
 
 ---
 
-## 3. Der technische Beweis: Programmierbare Energie
+## 3. Die technische Konsequenz: Programmierbare Kapitalinfrastruktur
 
-Dass Geld zu reiner Information geworden ist, hat eine revolutionäre Konsequenz, die die meisten Menschen noch nicht begriffen haben:
+Dass Geld und Eigentumsrechte an Unternehmen (Aktien, Anleihen, Fondsanteile) zu reiner digitaler Information geworden sind, hat eine revolutionäre Konsequenz, die die meisten Menschen noch nicht voll erfasst haben:
 
-> **Wenn Geld reine Information ist, unterliegt es den Gesetzen der Software.**  
+> **Wenn Geld und Kapital reine Information sind, unterliegen sie den Gesetzen der Software.**  
 > **Und Software ist programmierbar.**
 
-Wenn wir ein Computerspiel programmieren können, in dem Ressourcen nach bestimmten Regeln automatisch von Spielern erzeugt und getauscht werden; wenn wir Algorithmen schreiben können, die Datenpakete im Bruchteil einer Sekunde um den Globus schicken – dann können wir auch Algorithmen schreiben, die **Geldströme nach mathematisch fairen, stabilisierenden Regeln rotieren lassen.**
+Wenn wir globale Netzwerke programmieren können, die Datenpakete im Bruchteil einer Sekunde um den Globus schicken – dann können wir auch offene, transparente Software schreiben, die **Kapital breit gestreut investiert, Risiken automatisch begrenzt und menschliche Fehler ausschaltet.**
 
-Bisher programmiert die Wall Street diese Algorithmen exklusiv für einen einzigen Zweck: Maximale Rendite für das Großkapital.  
-Doch der Code selbst hat keine Moral. Ein Algorithmus diskriminiert nicht. Er führt stur das aus, was in seinen Zeilen geschrieben steht. 
+Bisher programmiert die Wall Street diese Algorithmen fast ausschließlich für ihre eigenen Gebühren und für das Großkapital.  
+Doch der Code selbst hat keine Moral. Ein Algorithmus diskriminiert nicht. Er führt stur das aus, was in seinen Zeilen geschrieben steht.
 
-Wenn wir den Code so programmieren, dass er nicht für astronomische Boni einiger weniger Banker arbeitet, sondern als lautloses Versorgungsnetz für normale Menschen, dann bändigen wir das mächtigste Werkzeug der Menschheitsgeschichte.
+Wenn wir den Code so programmieren, dass er nicht für astronomische Boni einiger weniger Banker arbeitet, sondern als kostengünstiges, diszipliniertes Schutz- und Verwaltungssystem für normale Menschen, dann demokratisieren wir das mächtigste Werkzeug der modernen Wirtschaft.
 
 ---
 

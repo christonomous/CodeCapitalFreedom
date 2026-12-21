@@ -17,7 +17,7 @@ Stattdessen stehen Sie vor einer völlig neuen, fast beängstigend freien Frage:
 
 ### Der unsichtbare Schleier
 
-Fast jeder Mensch auf diesem Planeten verbringt den größten Teil seiner wachen Lebenszeit in einem Zustand permanenter, latenter Existenzangst. Wir nennen es Pflichtgefühl, Berufsleben, Karriere oder einfach den Ernst des Lebens. Doch in Wahrheit ist es ein unsichtbares Korsett: der Zwang, unsere kostbarste, unwiederbringliche Lebenszeit gegen das nackte materielle Überleben einzutauschen. 
+Fast jeder Mensch auf diesem Planeten verbringt den größten Teil seiner wachen Lebenszeit in einem Zustand permanenter, latenter Existenzangst. Wir nennen es Pflichtgefühl, Berufsleben, Karriere oder einfach den Ernst des Lebens. Doch in Wahrheit ist es ein unsichtbares Korsett: der Zwang, unsere kostbarste, unwiederbringliche Lebenszeit gegen das nackte materielle Überleben einzutauschen.
 
 Wir haben uns so sehr an diesen Zustand gewöhnt, dass wir ihn für ein Naturgesetz halten – wie die Schwerkraft. Wir glauben, dass Menschen nur dann morgens aufstehen, wenn hinter ihnen die Peitsche des Hungers und der Obdachlosigkeit knallt.
 
@@ -25,21 +25,21 @@ Doch was wäre, wenn dieses Dogma eine der größten Fehlannahmen der Menschheit
 
 ### Das Paradox unserer Epoche
 
-Wir leben in einer Zeit des atemberaubenden Überflusses. Künstliche Intelligenz komponiert Musik, schreibt Software und diagnostiziert Krankheiten präziser als Mediziner. Roboter bauen Autos, Algorithmen steuern Logistikketten rund um den Globus. Die Produktivität der Menschheit war noch nie so gigantisch wie heute.
+Wir leben in einer Zeit des atemberaubenden Überflusses – und gleichzeitig in einer tief gespaltenen, **K-förmigen Wirtschaft**. Künstliche Intelligenz komponiert Musik, schreibt Software und unterstützt Mediziner bei Diagnosen. Roboter bauen Autos, Algorithmen steuern Logistikketten rund um den Globus. Die Produktivität der Menschheit war noch nie so gigantisch wie heute.
 
 Und doch stehen wir vor einer grotesken Absurdität:  
-Obwohl die Maschinen uns immer mehr Arbeit abnehmen, haben die Menschen nicht mehr Freiheit, sondern mehr Angst. Angst vor Jobverlust, Angst vor sozialem Abstieg, Angst vor einer Zukunft, in der sie nicht mehr „gebraucht“ werden.
+Während Vermögenswerte, Konzerngewinne und Kapitalmärkte von Rekord zu Rekord eilen, haben immer mehr normale Menschen nicht mehr Freiheit, sondern mehr Angst. Angst vor Jobverlust, Angst vor sozialem Abstieg, Angst vor einer Zukunft, in der ihre Arbeitskraft nicht mehr „gebraucht“ wird.
 
 ### Der Schlüssel am unerwartetsten Ort
 
-Dieses Buch wagt eine These, die auf den ersten Blick verrückt, anstößig oder unmöglich klingt:
+Dieses Buch wagt eine These, die auf den ersten Blick provokant, anstößig oder unmöglich klingt:
 
-> **Der Schlüssel zu unserer Befreiung liegt genau dort, wo die meisten Menschen das Grundübel unserer Welt vermuten – im algorithmischen Finanzmarkt.**
+> **Der Schlüssel zu unserer Befreiung liegt genau dort, wo die meisten Menschen das Grundübel unserer Welt vermuten – in den globalen Kapital- und Finanzmärkten, demokratisiert durch offenen Code.**
 
-Nicht, weil wir alle zu rücksichtslosen Zockern oder Daytradern an der Börse werden sollen.  
-Sondern weil das globale Finanzsystem in Wahrheit kein Casino ist, sondern eine gigantische Rechenmaschine. Eine Maschine, die bisher fast ausschließlich von einer winzigen Gruppe von Megabanken, Hedgefonds und Milliardären kontrolliert wird – die wir aber mit modernster Technologie (KI, Open-Source-Code und mathematischer Präzision) umprogrammieren können: zu einem lautlosen, automatisierten Fundament für das Gemeinwohl aller Menschen.
+Nicht, weil wir alle zu rücksichtslosen Zockern oder Daytradern an der Börse werden sollen – im Gegenteil: Kurzfristige Zockerei ist für die allermeisten Menschen eine mathematische Falle.  
+Sondern weil der Wohlstand der KI-Ära unaufhaltsam von der Lohnarbeit in die Kapitalmärkte wandert. Bisher werden diese Märkte und ihre mächtigsten Algorithmen fast ausschließlich von einer winzigen Gruppe von Megabanken, Hedgefonds und Großaktionären kontrolliert. Doch mit modernster Technologie – Open-Source-Code, KI-gestütztem Risikomanagement, fairem Marktdesign und kollektiver Kapitalinfrastruktur – können wir diese Maschine so umbauen, dass sie nicht länger einige wenige bereichert, sondern zu einem lautlosen, automatisierten Fundament für die Freiheit aller Menschen wird.
 
-Dieses Buch nimmt Sie mit auf eine Reise von der Psychologie der Angst über die verborgene Mathematik des Kapitals bis hin zu einer handfesten, bewiesenen Lösung für eine freie Gesellschaft.
+Dieses Buch macht Ihnen dabei keine leeren Versprechungen und keine Märchenrenditen vor. Es nimmt Sie mit auf eine nüchterne, faktenbasierte Reise – von der Psychologie der Angst über die verborgene Mathematik der Märkte bis hin zu den unbequemsten Gegenfragen (Startkapital, Inflation, Regulierung) und einer realistischen Architektur für eine freie Gesellschaft.
 
 ---
 
