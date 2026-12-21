@@ -4,7 +4,11 @@
   <img src="cover_a4.jpg" alt="Code, Capital & Freedom Book Cover" width="420" />
 </p>
 
-*From escaping the retail trap to building a financial freedom foundation: an open A-to-Z framework for quantitative discipline, global capital markets, and the bridge toward a Universal Basic Income.*
+**Machines are making the world richer than ever — yet most people feel less secure, not more free.**
 
-- 🇬🇧 **[English Edition](en/00_table_of_contents.md)**
-- 🇩🇪 **[Deutsche Ausgabe](de/00_inhaltsverzeichnis.md)**
+This book asks a simple, uncomfortable question: if wage labor can no longer guarantee security in the AI era, how do ordinary people build a real financial foundation without waiting for politics — and without falling for Wall Street hype or trading scams?
+
+No fairy-tale returns, no ideology, no jargon. Just honest math, real-world evidence, and a clear look at how open code, disciplined risk management, and global capital markets can turn financial anxiety into genuine freedom.
+
+- 🇬🇧 **[Read the English Edition](en/00_table_of_contents.md)**
+- 🇩🇪 **[Deutsche Ausgabe lesen](de/00_inhaltsverzeichnis.md)**
