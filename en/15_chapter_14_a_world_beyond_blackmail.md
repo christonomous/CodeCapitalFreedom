@@ -1,7 +1,7 @@
-# Chapter 13: A World Beyond Blackmail
+# Chapter 14: A World Beyond Blackmail
 ### *The Awakening of the Creative Society*
 
-[⬅️ Back](13_chapter_12_the_hardest_questions.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](15_chapter_14_the_reality_check.md)
+[⬅️ Back](14_chapter_13_the_hardest_questions.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](16_chapter_15_the_reality_check.md)
 
 ---
 
@@ -12,7 +12,7 @@ For decades, debates over Universal Basic Income stalled on a single, exhausting
 * Proponents spoke primarily of higher income taxes, new redistribution, and state bureaucracies.
 * Opponents rightly warned that excessive taxes drive away talent, weaken enterprises, and leave citizens entirely dependent on fiscal deficits and the whims of whoever holds office.
 
-When the foundation of basic human security no longer rests on permanent tax confiscation, however, but **grows out of democratized ownership of the AI era's productive capital and a near-zero-fee, algorithmically protected infrastructure**, the entire equation changes:
+When the foundation of basic human security no longer relies on ever-higher tax burdens, however, but **grows out of broader participation in the AI era's productive capital and a low-cost, algorithmically protected infrastructure**, the entire equation changes:
 
 > **It is not a handout from the state.**  
 > **It is humanity's natural dividend from the advancing automation of its civilization.**
@@ -51,4 +51,4 @@ Humanity is finally led back from being driven by existential fear to its true n
 
 ---
 
-[⬅️ Back](13_chapter_12_the_hardest_questions.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: Chapter 14: The Reality Check](15_chapter_14_the_reality_check.md)
+[⬅️ Back](14_chapter_13_the_hardest_questions.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: Chapter 15: The Reality Check](16_chapter_15_the_reality_check.md)

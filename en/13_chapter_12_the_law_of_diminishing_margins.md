@@ -1,7 +1,7 @@
-# Chapter 11: The Law of Diminishing Margins
-### *Why Arbitrage Doesn't Pay for Basic Income – the Death of Wall Street Extraction Does*
+# Chapter 12: The Law of Diminishing Margins
+### *Why Arbitrage Doesn't Pay for Basic Income – Lower Friction and Broader Participation Do*
 
-[⬅️ Back](11_chapter_10_the_invisible_infrastructure.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](13_chapter_12_the_hardest_questions.md)
+[⬅️ Back](12_chapter_11_the_invisible_infrastructure.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](14_chapter_13_the_hardest_questions.md)
 
 ---
 
@@ -35,7 +35,7 @@ Anyone claiming that a Universal Basic Income for eight billion people can be fu
 
 Does this realization mean the project has failed? **Quite the opposite—only now does it become mathematically bulletproof!**
 
-Remember our core metaphor from Chapter 6: **You cannot eat engine oil.**  
+Remember our core metaphor from Chapter 7: **You cannot eat engine oil.**  
 The mistake was only looking for the primary income stream inside the *engine oil* (short-term arbitrage) instead of inside the *engine* (productive capital)!
 
 Where, after all, do the **tens of trillions of dollars** actually sit that are generated year after year—and are expanding rapidly because of AI?  
@@ -55,12 +55,12 @@ PILLAR 2: THE ACTIVE BUBBLE SHIELD (Sharp Long/Short Quant Trading)
    - Systematic Trend Following (CTAs / Crisis Alpha, Hurst et al. 2017),
      Mean Reversion & Volatility Harvesting – defends against AI bubbles!
    - Rigorously validated by local open-source AI (CPCV, Monte Carlo)
-   - Law of diminishing margins (Delta P -> 0) crushes WALL STREET'S
-     PARASITIC EXTRACTION MARGINS toward zero
+   - Law of diminishing margins (Delta P -> 0) compresses
+     HIGH INTERMEDIARY & FEE MARGINS toward zero
                                  =
 RESULT: THE CRISIS-RESILIENT CITIZEN DIVIDEND
    - The real return of the global economy flows nearly frictionlessly to
-     people – actively shielded from bubbles, crash panic, and fee drag.
+     people – actively shielded from bubbles, crash panic, and high fees.
 ```
 
 ---
@@ -69,11 +69,11 @@ RESULT: THE CRISIS-RESILIENT CITIZEN DIVIDEND
 
 Now the **Law of Diminishing Margins ($\lim_{N \to \infty} \Delta P = 0$)** unfolds its real, massive societal power:
 
-* **In the old world** (a few mega-banks, opaque products, emotional retail investors), financial intermediaries skim off gigantic margins—through 1.5% to 2.5% annual fund fees, wide spreads, front-running, and panic selling during crashes.
-* **In the new world** (open code, transparent markets, Frequent Batch Auctions, client-owned structures like Vanguard), competition drives those exact **extraction margins toward zero**.
+* **In the old world** (a few large providers, opaque products, emotional retail investors), enormous returns are lost to 1.5% to 2.5% annual fund fees, wide spreads, suboptimal execution, and panic selling during crashes.
+* **In the new world** (open code, transparent markets, Frequent Batch Auctions, client-owned structures like Vanguard), healthy competition compresses those exact **friction and intermediary costs toward zero**.
 
-The system therefore does not explode when millions of people join in. **It democratizes the ownership returns of the global economy!**  
-The returns reaching individuals are not money "ripped off" from other traders—they are a fair share in the real productivity and automation gains of our civilization.
+The system therefore does not explode when millions of people join in—and it takes nothing away from anyone. **It opens the ownership returns of the global economy to everyone!**  
+The returns reaching individuals do not come at someone else's expense—they come from a fair share in the real value creation and productivity gains of our civilization.
 
 Yet at this exact point, every honest reader asks the **hardest and most important question in the entire book**:  
 *"That finally makes economic sense—but where does someone with $500 in their bank account get the starting capital for this engine?!"*
@@ -82,4 +82,4 @@ We answer that question—alongside inflation and the problem of unpleasant work
 
 ---
 
-[⬅️ Back](11_chapter_10_the_invisible_infrastructure.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: Chapter 12: The Hardest Questions](13_chapter_12_the_hardest_questions.md)
+[⬅️ Back](12_chapter_11_the_invisible_infrastructure.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: Chapter 13: The Hardest Questions](14_chapter_13_the_hardest_questions.md)

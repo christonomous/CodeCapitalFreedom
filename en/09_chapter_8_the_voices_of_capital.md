@@ -1,7 +1,7 @@
-# Chapter 7: The Voices of Capital
+# Chapter 8: The Voices of Capital
 ### *The Market as Price-Discovery Democracy – and When Swarm Intelligence Fails*
 
-[⬅️ Back](07_chapter_6_understanding_trading.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](09_chapter_8_a_level_playing_field.md)
+[⬅️ Back](08_chapter_7_understanding_trading.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](10_chapter_9_a_level_playing_field.md)
 
 ---
 
@@ -35,7 +35,7 @@ This means: when a multi-billion-dollar hedge fund or a gigantic investment bank
 
 The individual retail saver trying to put 500 aside for their future drops in a single tiny slip of paper.
 
-As long as the world's productive capital remains concentrated in the hands of a tiny minority, the market is not a broad citizen democracy, but a **capital oligarchy**. Major players can amplify trends, trigger panic selling, and systematically push unprepared small investors out of the market.
+As long as most productive capital remains heavily concentrated, market price discovery stays structurally unbalanced—not out of malice by individual participants, but simply because of the sheer scale of institutional capital flows. Unprepared small investors easily fall behind in such an environment.
 
 ---
 
@@ -73,4 +73,4 @@ The key therefore does not lie in everyone studying economics—but in understan
 
 ---
 
-[⬅️ Back](07_chapter_6_understanding_trading.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: A Level Playing Field for Everyone](09_chapter_8_a_level_playing_field.md)
+[⬅️ Back](08_chapter_7_understanding_trading.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: A Level Playing Field for Everyone](10_chapter_9_a_level_playing_field.md)

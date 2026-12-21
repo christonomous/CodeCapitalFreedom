@@ -1,7 +1,7 @@
-# Kapitel 7: Die Stimmen des Kapitals
+# Kapitel 8: Die Stimmen des Kapitals
 ### *Der Markt als Preisfindungs-Demokratie – und wann Schwarmintelligenz versagt*
 
-[⬅️ Zurück](07_kapitel_6_trading_verstehen_schmiermittel_statt_spielbank.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](09_kapitel_8_waffengleichheit_fuer_jedermann.md)
+[⬅️ Zurück](08_kapitel_7_trading_verstehen_schmiermittel_statt_spielbank.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](10_kapitel_9_waffengleichheit_fuer_jedermann.md)
 
 ---
 
@@ -35,7 +35,7 @@ Das bedeutet: Wenn ein Multimilliarden-Dollar-Hedgefonds oder eine gigantische I
 
 Der einzelne Kleinanleger, der mit 500 Euro Erspartem vorsorgen möchte, wirft einen einzigen winzigen Zettel hinein.
 
-Solange das Produktivkapital der Welt in den Händen einer winzigen Minderheit konzentriert bleibt, ist der Markt keine breite Bürger-Demokratie, sondern eine **Kapital-Oligarchie**. Großakteure können Trends künstlich verstärken, Panikverkäufe auslösen und unvorbereitete Kleinanleger systematisch aus dem Markt drängen.
+Solange der Großteil des Produktivkapitals stark konzentriert bleibt, ist die Preisfindung im Markt strukturell unausgewogen – nicht aus bösem Willen einzelner Akteure, sondern schlicht durch die enorme Größe institutioneller Kapitalströme. Unvorbereitete Privatanleger geraten in einem solchen Umfeld leicht ins Hintertreffen.
 
 ---
 
@@ -73,4 +73,4 @@ Der Schlüssel liegt also nicht darin, dass jeder Mensch Wirtschaftswissenschaft
 
 ---
 
-[⬅️ Zurück](07_kapitel_6_trading_verstehen_schmiermittel_statt_spielbank.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Waffengleichheit für jedermann](09_kapitel_8_waffengleichheit_fuer_jedermann.md)
+[⬅️ Zurück](08_kapitel_7_trading_verstehen_schmiermittel_statt_spielbank.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Chancengleichheit für jedermann](10_kapitel_9_waffengleichheit_fuer_jedermann.md)

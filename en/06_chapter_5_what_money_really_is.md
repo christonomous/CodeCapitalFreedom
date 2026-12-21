@@ -1,7 +1,7 @@
 # Chapter 5: What Money Really Is
 ### *Not Gold, Not Coercion, But Information*
 
-[⬅️ Back to Chapter 4](05_chapter_4_the_extremism_paradox.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Chapter 6](07_chapter_6_understanding_trading.md)
+[⬅️ Back to Chapter 4](05_chapter_4_the_extremism_paradox.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Chapter 6](07_chapter_6_the_physics_of_money.md)
 
 ---
 
@@ -23,15 +23,26 @@ Money solves this problem of the *coincidence of wants*: it acts as a universal 
 
 ---
 
-## 2. The Evolution: From Lumps of Metal to Pure Information
+## 2. Older Than the Wheel: The True Evolution of Money
 
-The history of money is the history of its dematerialization:
-1. **Commodity Money:** Shells, salt, cattle (hard to transport, perishable).
-2. **Metallic Money:** Gold and silver (durable, but heavy and unsafe to transport across continents).
-3. **Paper Money:** Certificates for deposited gold (lighter, but dependent on state issuers).
+Money is one of the oldest and most efficient inventions in human history—and in its original form as an abstract accounting and value-recording protocol, **it is factually older than the wheel** (and even older than writing):
+
+* As archaeologist **Denise Schmandt-Besserat** (*Before Writing*, 1992) documented, people in ancient Mesopotamia were already using standardized geometric **clay tokens** around **8000 BCE** to record and trade supplies, claims, and debts (grain, oil, livestock)—and by roughly 3500 BCE sealed them inside hollow clay envelopes (*bullae*) as binding contracts, out of which cuneiform writing directly evolved.
+* By contrast, the earliest undisputed archaeological evidence for the **invention of the wheel** dates only to roughly **3500 to 4000 BCE**—more than four thousand years later!
+
+The history of money therefore did not begin with metal coins; from the very beginning it was an information system that progressively dematerialized across millennia:
+1. **Accounting Tokens & Ledgers (from ~8000 BCE):** Clay tokens and credit records—abstract information predating both the wheel and writing.
+2. **Commodity & Metallic Money (first minted coins from ~600 BCE):** Shells, salt, later gold and silver (durable, yet heavy and impractical across continents).
+3. **Paper Money:** Certificates representing stored value (lighter, yet dependent on issuers).
 4. **Digital Commercial-Bank Money:** Bits and bytes in commercial and central bank databases.
 
 As the **Bank of England** explained in its landmark report *"Money creation in the modern economy"* (2014), in modern economies over **90% of money**—roughly **97%** in the United Kingdom—no longer exists physically as cash at all, but purely as electronic ledger entries (commercial bank deposits). When you pay with your debit card at the supermarket, not a single banknote moves—only digital accounting entries are updated between servers.
+
+### The Tool vs. the Craft
+If money is such an ancient, remarkably efficient invention—why do so many people today feel overwhelmed or hurt by it?  
+**Because the problem is not the tool; the problem is the lack of trained craftsmanship.**
+
+When an untrained person gets shocked by an exposed power line or cuts themselves with a surgical scalpel, nobody demands abolishing electricity or surgery. Everyone immediately understands: a powerful tool requires **trained craft, proper education, and reliable safeguards**. With money, we do the exact opposite—twelve years of schooling teach almost nobody the craft of compounding, risk, and markets. The result is untrained participants relying on flawed habits and eventually blaming the tool itself.
 
 ---
 
@@ -42,13 +53,13 @@ The fact that money and ownership claims on enterprises (stocks, bonds, fund sha
 > **If money and capital are pure information, they obey the laws of software.**  
 > **And software is programmable.**
 
-If we can program global networks that route data packets around the earth in a fraction of a second—then we can also write open, transparent software that **invests capital broadly, limits risk automatically, and removes human error.**
+If we can program global networks that route data packets around the earth in a fraction of a second—then we can also write open, transparent software that **encodes sound craftsmanship, limits risk automatically, and catches human mistakes.**
 
-Until now, Wall Street has programmed these algorithms almost exclusively for its own fees and for large capital.  
-Yet code itself has no morality. An algorithm does not discriminate. It stubbornly executes whatever is written in its lines.
+Until now, such professional systems were available mainly to large financial institutions.  
+Yet code itself does not discriminate. It reliably executes whatever is written in its lines.
 
-When we program the code so that it does not work for the astronomical bonuses of a few bankers, but as a low-cost, disciplined protection and management system for ordinary people, we democratize the most powerful tool in the modern economy.
+When we use open code to make solid risk discipline and trained craftsmanship accessible to everyone as a low-cost, transparent tool, we reunite a 10,000-year-old invention with the technology of the 21st century.
 
 ---
 
-[⬅️ Back to Chapter 4](05_chapter_4_the_extremism_paradox.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Chapter 6: Understanding Trading – Lubricant Instead of Casino](07_chapter_6_understanding_trading.md)
+[⬅️ Back to Chapter 4](05_chapter_4_the_extremism_paradox.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Chapter 6: The Physics of Money](07_chapter_6_the_physics_of_money.md)

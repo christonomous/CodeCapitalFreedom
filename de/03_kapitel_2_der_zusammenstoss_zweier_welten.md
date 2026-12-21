@@ -1,5 +1,5 @@
 # Kapitel 2: Der Zusammenstoß zweier Welten
-### *Zwischen Planwirtschaft und Raubtierkapitalismus – Ein persönlicher Weg zur Wahrheit*
+### *Zwischen Planwirtschaft und ungezügeltem Kapitalismus – Ein persönlicher Weg zur Lösung*
 
 [⬅️ Zurück zu Kapitel 1](02_kapitel_1_das_hamsterrad_der_existenzangst.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter zu Kapitel 3](04_kapitel_3_das_jahrhundert_der_maschinen.md)
 
@@ -87,7 +87,7 @@ Vor allem aber hatte das Startup einen fatalen systemischen Konstruktionsfehler:
 
 ---
 
-## 4. Die Geburt des Trojanischen Pferdes: „Ich muss mir selbst helfen“
+## 4. Ein neuer, konstruktiver Weg: „Ich muss mir selbst helfen“
 
 Das Scheitern von Ecosis war schmerzhaft, aber es war die heilsamste Lektion meines Lebens. Über ein Jahrzehnt lang hatte ich mich intensiv mit dem bedingungslosen Grundeinkommen beschäftigt – und irgendwann begriff ich schmerzhaft ehrlich: **So, wie es politisch diskutiert wird, funktioniert es nicht. Niemand wird kommen, um mich zu retten. Ich muss mir selbst helfen.**
 
@@ -103,12 +103,12 @@ Dabei lernte ich schnell zwei ebenso harte wie befreiende Wahrheiten:
 
 Ein solches System muss zwei Dinge leisten:
 1. **Es muss dem Individuum heute helfen:** Durch offenen, lokal prüfbaren Code, aktive Risikokontrolle und harte Schutzleitplanken ermöglicht es dem Einzelnen schon heute echte Selbsthilfe – unabhängig von politischen Mehrheiten.
-2. **Es muss kollektiv skalieren können:** Je mehr Menschen über transparente, regulierte und skalierbare Multi-Strategie-Strukturen teilhaben, desto mehr schrumpft die Extraktionsmacht einzelner Finanzoligarchen.
+2. **Es muss kollektiv skalieren können:** Je mehr Menschen über transparente, regulierte und skalierbare Multi-Strategie-Strukturen teilhaben, desto ausgewogener, liquider und fairer wird das Gesamtsystem für alle.
 
-Ich habe auf diesem langen Weg meine naive Ideologie hinter mir gelassen. Ich bin kein linker Träumer mehr und kein blinder Spekulant.  
-Ich suche – und erarbeite in diesem Buch gemeinsam mit Ihnen – eine **nüchterne, sachliche, mathematisch überprüfbare Lösung für die Welt, in der wir tatsächlich leben**.
+Ich habe auf diesem langen Weg jede Ideologie hinter mir gelassen. Ich will niemanden bekämpfen und niemandem etwas wegnehmen – ich bin kein linker Träumer mehr und kein blinder Spekulant.  
+Ich suche – und erarbeite in diesem Buch gemeinsam mit Ihnen – eine **nüchterne, sachliche, konstruktive Lösung für alle Menschen da draußen**.
 
-Das ist das **Trojanische Pferd des Kapitals**: Wir bekämpfen das System nicht mit Parolen, sondern wir nutzen seine eigene, unbestechliche Logik – aktive, wissenschaftlich validierte Strategien, den Zinseszins produktiven Kapitals und die Disziplin offenen Codes –, um uns Schritt für Schritt aus der Abhängigkeit zu befreien.
+Genau das ist der Kern dieses Ansatzes: Wir bekämpfen niemanden mit Parolen, sondern wir nutzen die bewährte, transparente Logik der Märkte – aktive, wissenschaftlich validierte Strategien, den Zinseszins produktiven Kapitals und die Disziplin offenen Codes –, um allen Menschen Schritt für Schritt mehr Sicherheit und Freiheit zu ermöglichen.
 
 ---
 

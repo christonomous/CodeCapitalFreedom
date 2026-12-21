@@ -1,7 +1,7 @@
 # Sources and Bibliography
 ### *Scientific Evidence, Datasets, and Original Literature*
 
-[⬅️ Back to Epilogue](16_epilogue_the_open_gate.md) | [📖 Table of Contents](00_table_of_contents.md)
+[⬅️ Back to Epilogue](17_epilogue_the_open_gate.md) | [📖 Table of Contents](00_table_of_contents.md)
 
 ---
 
@@ -62,12 +62,23 @@ This bibliography serves the scientific and factual verifiability of all data, s
 ---
 
 ### Chapter 5: What Money Really Is
+* **Origins of Money as an Accounting & Clay-Token System (~8000 BCE, Older Than the Wheel ~3500–4000 BCE):**  
+  Schmandt-Besserat, Denise (1992): *Before Writing, Vol. I: From Counting to Cuneiform*. Austin: University of Texas Press.
 * **Electronic Commercial-Bank Money (~97% in the UK, >90% in Modern Economies):**  
   McLeay, Michael; Radia, Amar; Thomas, Ryland (Bank of England, 2014): *"Money creation in the modern economy"*. In: **Bank of England Quarterly Bulletin**, 2014 Q1.
 
 ---
 
-### Chapter 6: Understanding Trading – Lubricant Instead of Casino
+### Chapter 6: The Physics of Money
+* **Econophysics, the Yard-Sale Model & Wealth Condensation:**  
+  Boghosian, Bruce M. (2019): *"Is Inequality Inevitable?"*. In: **Scientific American**, Vol. 321, No. 5 (November 2019), pp. 70–77.  
+  Chakraborti, Anirban (2002): *"Distributions of Money in Model Markets of Economy"*. In: **International Journal of Modern Physics C**, Vol. 13, No. 10, pp. 1315–1321.
+* **Financial Markets as Complex Adaptive Ecosystems:**  
+  Lo, Andrew W. (2017): *Adaptive Markets: Financial Evolution at the Speed of Thought*. Princeton: Princeton University Press.
+
+---
+
+### Chapter 7: Understanding Trading – Lubricant Instead of Casino
 * **Global Foreign Exchange Turnover ($7.5T Daily in 2022; $9.6T Daily in 2025):**  
   Bank for International Settlements (BIS, Basel): *"Triennial Central Bank Survey of Foreign Exchange and Over-the-counter (OTC) Derivatives Markets"* (2022 & 2025 editions). [BIS FX Surveys](https://www.bis.org/statistics/rpfx25.htm).
 * **Classical Argument on Stabilizing Speculation:**  
@@ -77,7 +88,7 @@ This bibliography serves the scientific and factual verifiability of all data, s
 
 ---
 
-### Chapter 7: The Voices of Capital
+### Chapter 8: The Voices of Capital
 * **Wisdom of Crowds & Galton's Ox Experiment (Median 1,207 / Mean 1,197 vs. 1,198 lbs):**  
   Galton, Francis (1907): *"Vox Populi"*. In: **Nature**, Vol. 75, pp. 450–451 (March 7, 1907).  
   Wallis, Kenneth F. (2014): *"Revisiting Francis Galton's Forecasting Competition"*. In: **Statistical Science**, Vol. 29, No. 3, pp. 420–424.
@@ -88,7 +99,7 @@ This bibliography serves the scientific and factual verifiability of all data, s
 
 ---
 
-### Chapter 8: A Level Playing Field for Everyone
+### Chapter 9: A Level Playing Field for Everyone
 * **Loss Rates of Retail Day Traders & Leveraged CFD Accounts:**  
   European Securities and Markets Authority (ESMA): Regulatory analyses of retail CFD accounts (74–89% loss rate).  
   Chagué, Fernando; De-Losso, Rodrigo; Giovannetti, Bruno (2020): *"Day Trading for a Living?"*. In: **Brazilian Review of Finance**, Vol. 18, No. 3, pp. 1–16 (97% loss rate among persistent futures day traders).
@@ -103,7 +114,7 @@ This bibliography serves the scientific and factual verifiability of all data, s
 
 ---
 
-### Chapter 9: The Greatest Enemy in the Mirror
+### Chapter 10: The Greatest Enemy in the Mirror
 * **Loss Aversion & Psychology of Risk (*Prospect Theory*):**  
   Kahneman, Daniel; Tversky, Amos (1979): *"Prospect Theory: An Analysis of Decision under Risk"*. In: **Econometrica**, Vol. 47, No. 2, pp. 263–291.  
   Kahneman, Daniel (2011): *Thinking, Fast and Slow*. New York: Farrar, Straus and Giroux.
@@ -114,13 +125,13 @@ This bibliography serves the scientific and factual verifiability of all data, s
 
 ---
 
-### Chapter 10: The Invisible Infrastructure
+### Chapter 11: The Invisible Infrastructure
 * **Client-Owned Financial Infrastructure (Vanguard Model):**  
   Bogle, John C. (2017): *The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns* (10th Anniversary Edition). Hoboken: Wiley.
 
 ---
 
-### Chapter 11: The Law of Diminishing Margins
+### Chapter 12: The Law of Diminishing Margins
 * **No-Arbitrage Principle & Asset Pricing:**  
   Ross, Stephen A. (1976): *"The Arbitrage Theory of Capital Asset Pricing"*. In: **Journal of Economic Theory**, Vol. 13, Issue 3, pp. 341–360.  
   Cochrane, John H. (2005): *Asset Pricing: Revised Edition*. Princeton: Princeton University Press.
@@ -132,7 +143,7 @@ This bibliography serves the scientific and factual verifiability of all data, s
 
 ---
 
-### Chapters 12 & 14: Starting Capital, Citizen Funds & Reality Check
+### Chapters 13 & 15: Starting Capital, Citizen Funds & Reality Check
 * **Norway's Sovereign Wealth Fund (~22T NOK / ~$2.3–2.4T; 3% Real Spending Rule *Handlingsregelen*):**  
   Norges Bank Investment Management (NBIM, 2025/2026): Quarterly and Annual Reports of the *Government Pension Fund Global* ([nbim.no](https://www.nbim.no)).
 * **Citizen Wealth Fund (*Social Wealth Fund*) & Birth Endowment (*Baby Bonds*) Frameworks:**  
@@ -145,4 +156,4 @@ This bibliography serves the scientific and factual verifiability of all data, s
 
 ---
 
-[⬅️ Back to Epilogue](16_epilogue_the_open_gate.md) | [📖 Table of Contents](00_table_of_contents.md)
+[⬅️ Back to Epilogue](17_epilogue_the_open_gate.md) | [📖 Table of Contents](00_table_of_contents.md)

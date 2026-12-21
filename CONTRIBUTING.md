@@ -20,7 +20,7 @@ Because this work represents years of research and personal conviction, **all im
 1. **Keep German (`de/`) and English (`en/`) in Sync:**  
    Whenever you propose a substantive change to a chapter, please update **both** the German and English editions in the same Pull Request (or clearly flag it in the PR if you need help with the other language).
 2. **Cite Primary Sources:**  
-   Every empirical claim, study, or direct quote must be verifiable and listed in `17_quellen_und_literaturverzeichnis.md` and `17_sources_and_bibliography.md`. Never put paraphrases inside quotation marks.
+   Every empirical claim, study, or direct quote must be verifiable and listed in `18_quellen_und_literaturverzeichnis.md` and `18_sources_and_bibliography.md`. Never put paraphrases inside quotation marks.
 3. **No Hype, No Advertising, No Fairy-Tale Returns:**  
    This book stays strictly independent, educational, and mathematically honest. Product pitches, affiliate links, or unrealistic return promises will not be merged.
 

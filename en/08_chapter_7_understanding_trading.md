@@ -1,7 +1,7 @@
-# Chapter 6: Understanding Trading – Lubricant Instead of Casino
+# Chapter 7: Understanding Trading – Lubricant Instead of Casino
 ### *Why the Market Is the Nervous System of the Global Economy – and Where Its Limits Lie*
 
-[⬅️ Back](06_chapter_5_what_money_really_is.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](08_chapter_7_the_voices_of_capital.md)
+[⬅️ Back](07_chapter_6_the_physics_of_money.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](09_chapter_8_the_voices_of_capital.md)
 
 ---
 
@@ -10,7 +10,7 @@
 When the average person hears the word "trading" or "stock market," an image of moral reprehensibility almost inevitably arises:  
 One pictures frantic people in front of six monitors, betting on falling prices, profiting from crises, and essentially creating nothing productive. Many say: *"Trading is a zero-sum game. If one wins, another must lose. Technically, you're just taking money from each other."*
 
-In the realm of short-term speculation, that accusation actually hits an important truth—one we will return to very honestly in Chapter 11. Yet a blanket condemnation still misses the bigger picture. Financial markets perform three functions without which no modern real economy could survive.
+In the realm of short-term speculation, that accusation actually hits an important truth—one we will return to very honestly in Chapter 12. Yet a blanket condemnation still misses the bigger picture. Financial markets perform three functions without which no modern real economy could survive.
 
 ---
 
@@ -80,4 +80,4 @@ The problem with today's financial markets is therefore not their existence. The
 
 ---
 
-[⬅️ Back](06_chapter_5_what_money_really_is.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: The Voices of Capital](08_chapter_7_the_voices_of_capital.md)
+[⬅️ Back](07_chapter_6_the_physics_of_money.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: The Voices of Capital](09_chapter_8_the_voices_of_capital.md)

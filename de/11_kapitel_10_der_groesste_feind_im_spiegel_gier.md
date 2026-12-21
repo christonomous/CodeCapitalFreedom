@@ -1,7 +1,7 @@
-# Kapitel 9: Der größte Feind im Spiegel
+# Kapitel 10: Der größte Feind im Spiegel
 ### *Das Problem der Gier – und wie Code den Menschen vor sich selbst schützt*
 
-[⬅️ Zurück](09_kapitel_8_waffengleichheit_fuer_jedermann.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](11_kapitel_10_die_unsichtbare_infrastruktur.md)
+[⬅️ Zurück](10_kapitel_9_waffengleichheit_fuer_jedermann.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](12_kapitel_11_die_unsichtbare_infrastruktur.md)
 
 ---
 
@@ -125,4 +125,4 @@ Weil dieses Buch Menschen ermutigt, die Finanzmärkte und offene Algorithmen zu 
 
 ---
 
-[⬅️ Zurück](09_kapitel_8_waffengleichheit_fuer_jedermann.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Die unsichtbare Infrastruktur](11_kapitel_10_die_unsichtbare_infrastruktur.md)
+[⬅️ Zurück](10_kapitel_9_waffengleichheit_fuer_jedermann.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Die unsichtbare Infrastruktur](12_kapitel_11_die_unsichtbare_infrastruktur.md)

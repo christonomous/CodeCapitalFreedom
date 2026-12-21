@@ -1,7 +1,7 @@
-# Chapter 10: The Invisible Infrastructure
+# Chapter 11: The Invisible Infrastructure
 ### *When Technology Quietly, Legally, and Tax-Efficiently Serves in the Background*
 
-[⬅️ Back](10_chapter_9_the_greatest_enemy_in_the_mirror.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](12_chapter_11_the_law_of_diminishing_margins.md)
+[⬅️ Back](11_chapter_10_the_greatest_enemy_in_the_mirror.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](13_chapter_12_the_law_of_diminishing_margins.md)
 
 ---
 
@@ -60,4 +60,4 @@ What does such an infrastructure feel like in everyday life?
 
 ---
 
-[⬅️ Back](10_chapter_9_the_greatest_enemy_in_the_mirror.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: The Law of Diminishing Margins](12_chapter_11_the_law_of_diminishing_margins.md)
+[⬅️ Back](11_chapter_10_the_greatest_enemy_in_the_mirror.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: The Law of Diminishing Margins](13_chapter_12_the_law_of_diminishing_margins.md)

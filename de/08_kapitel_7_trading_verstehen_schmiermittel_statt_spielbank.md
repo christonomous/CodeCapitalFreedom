@@ -1,7 +1,7 @@
-# Kapitel 6: Trading verstehen – Schmiermittel statt Spielbank
+# Kapitel 7: Trading verstehen – Schmiermittel statt Spielbank
 ### *Warum der Markt das Nervensystem der Weltwirtschaft ist – und wo seine Grenzen liegen*
 
-[⬅️ Zurück](06_kapitel_5_was_geld_wirklich_ist.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](08_kapitel_7_die_stimmen_des_kapitals.md)
+[⬅️ Zurück](07_kapitel_6_die_physik_des_geldes.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](09_kapitel_8_die_stimmen_des_kapitals.md)
 
 ---
 
@@ -10,7 +10,7 @@
 Wenn der normale Mensch an das Wort „Trading“ oder „Börsenhandel“ denkt, entsteht fast unweigerlich ein Bild moralischer Verwerflichkeit:  
 Man sieht hektische Menschen vor sechs Bildschirmen, die auf fallende Kurse wetten, sich an Krisen bereichern und im Grunde nichts Produktives schaffen. Viele sagen: *„Trading ist ein Nullsummenspiel. Wenn einer gewinnt, muss ein anderer verlieren. Man nimmt sich technisch gesehen gegenseitig das Geld weg.“*
 
-Dieser Vorwurf trifft im Bereich kurzfristiger Spekulation sogar einen wichtigen Kern – genau darauf kommen wir in Kapitel 11 noch sehr ehrlich zurück. Und doch greift das pauschale Urteil zu kurz. Denn der Finanzmarkt erfüllt für das Überleben unserer modernen Welt drei Funktionen, ohne die keine Realwirtschaft mehr funktionieren würde.
+Dieser Vorwurf trifft im Bereich kurzfristiger Spekulation sogar einen wichtigen Kern – genau darauf kommen wir in Kapitel 12 noch sehr ehrlich zurück. Und doch greift das pauschale Urteil zu kurz. Denn der Finanzmarkt erfüllt für das Überleben unserer modernen Welt drei Funktionen, ohne die keine Realwirtschaft mehr funktionieren würde.
 
 ---
 
@@ -80,4 +80,4 @@ Das Problem an den heutigen Finanzmärkten ist also nicht ihre Existenz. Das Pro
 
 ---
 
-[⬅️ Zurück](06_kapitel_5_was_geld_wirklich_ist.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Die Stimmen des Kapitals](08_kapitel_7_die_stimmen_des_kapitals.md)
+[⬅️ Zurück](07_kapitel_6_die_physik_des_geldes.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Die Stimmen des Kapitals](09_kapitel_8_die_stimmen_des_kapitals.md)

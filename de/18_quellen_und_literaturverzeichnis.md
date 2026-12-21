@@ -1,7 +1,7 @@
 # Quellen- und Studienverzeichnis
 ### *Wissenschaftliche Nachweise, Datensätze und Originalliteratur*
 
-[⬅️ Zurück zum Epilog](16_epilog_das_offene_tor.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md)
+[⬅️ Zurück zum Epilog](17_epilog_das_offene_tor.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md)
 
 ---
 
@@ -62,12 +62,23 @@ Dieses Verzeichnis dient der wissenschaftlichen und faktischen Nachvollziehbarke
 ---
 
 ### Kapitel 5: Was Geld wirklich ist
+* **Ursprung des Geldes als Buchführungs- und Zählmarken-System (~8000 v. Chr., älter als das Rad ~3500–4000 v. Chr.):**  
+  Schmandt-Besserat, Denise (1992): *Before Writing, Vol. I: From Counting to Cuneiform*. Austin: University of Texas Press.
 * **Digitales Giralgeld (~97 % in Großbritannien, >90 % in modernen Volkswirtschaften):**  
   McLeay, Michael; Radia, Amar; Thomas, Ryland (Bank of England, 2014): *„Money creation in the modern economy“*. In: **Bank of England Quarterly Bulletin**, 2014 Q1.
 
 ---
 
-### Kapitel 6: Trading verstehen – Schmiermittel statt Spielbank
+### Kapitel 6: Die Physik des Geldes
+* **Ökonophysik, Yard-Sale-Modell & Vermögens-Kondensation (*Wealth Condensation*):**  
+  Boghosian, Bruce M. (2019): *„Is Inequality Inevitable?“*. In: **Scientific American**, Vol. 321, No. 5 (November 2019), S. 70–77.  
+  Chakraborti, Anirban (2002): *„Distributions of Money in Model Markets of Economy“*. In: **International Journal of Modern Physics C**, Vol. 13, No. 10, S. 1315–1321.
+* **Finanzmärkte als komplexe adaptive Ökosysteme:**  
+  Lo, Andrew W. (2017): *Adaptive Markets: Financial Evolution at the Speed of Thought*. Princeton: Princeton University Press.
+
+---
+
+### Kapitel 7: Trading verstehen – Schmiermittel statt Spielbank
 * **Globaler Devisenmarkt-Umsatz (7,5 Bio. USD in 2022; 9,6 Bio. USD in 2025):**  
   Bank for International Settlements (BIS / BIZ, Basel): *„Triennial Central Bank Survey of Foreign Exchange and Over-the-counter (OTC) Derivatives Markets“* (Ausgaben 2022 & 2025). [BIS FX Surveys](https://www.bis.org/statistics/rpfx25.htm).
 * **Klassische These zur stabilisierenden Spekulation:**  
@@ -77,7 +88,7 @@ Dieses Verzeichnis dient der wissenschaftlichen und faktischen Nachvollziehbarke
 
 ---
 
-### Kapitel 7: Die Stimmen des Kapitals
+### Kapitel 8: Die Stimmen des Kapitals
 * **Schwarmintelligenz & Galtons Ochsen-Experiment (Median 1.207 / Mittelwert 1.197 vs. 1.198 Pfund):**  
   Galton, Francis (1907): *„Vox Populi“*. In: **Nature**, Vol. 75, S. 450–451 (7. März 1907).  
   Wallis, Kenneth F. (2014): *„Revisiting Francis Galton's Forecasting Competition“*. In: **Statistical Science**, Vol. 29, No. 3, S. 420–424.
@@ -88,7 +99,7 @@ Dieses Verzeichnis dient der wissenschaftlichen und faktischen Nachvollziehbarke
 
 ---
 
-### Kapitel 8: Waffengleichheit für jedermann
+### Kapitel 9: Chancengleichheit für jedermann
 * **Verlustquoten privater Daytrader & gehebelter CFD-Konten:**  
   European Securities and Markets Authority (ESMA): Regulatorische Auswertungen zu Retail-CFD-Konten (74–89 % Verlustquote).  
   Chagué, Fernando; De-Losso, Rodrigo; Giovannetti, Bruno (2020): *„Day Trading for a Living?“*. In: **Brazilian Review of Finance**, Vol. 18, No. 3, S. 1–16 (97 % Verlustquote bei dauerhaften Futures-Daytradern).
@@ -103,7 +114,7 @@ Dieses Verzeichnis dient der wissenschaftlichen und faktischen Nachvollziehbarke
 
 ---
 
-### Kapitel 9: Der größte Feind im Spiegel
+### Kapitel 10: Der größte Feind im Spiegel
 * **Verlustaversion & Psychologie des Risikos (*Prospect Theory*):**  
   Kahneman, Daniel; Tversky, Amos (1979): *„Prospect Theory: An Analysis of Decision under Risk“*. In: **Econometrica**, Vol. 47, No. 2, S. 263–291.  
   Kahneman, Daniel (2011): *Thinking, Fast and Slow*. New York: Farrar, Straus and Giroux (dt.: *Schnelles Denken, langsames Denken*, Siedler Verlag).
@@ -114,13 +125,13 @@ Dieses Verzeichnis dient der wissenschaftlichen und faktischen Nachvollziehbarke
 
 ---
 
-### Kapitel 10: Die unsichtbare Infrastruktur
+### Kapitel 11: Die unsichtbare Infrastruktur
 * **Kundengetragene Finanz-Infrastruktur (Vanguard-Modell):**  
   Bogle, John C. (2017): *The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns* (10th Anniversary Edition). Hoboken: Wiley.
 
 ---
 
-### Kapitel 11: Das Gesetz der abnehmenden Marge
+### Kapitel 12: Das Gesetz der abnehmenden Marge
 * **No-Arbitrage-Prinzip & Asset Pricing:**  
   Ross, Stephen A. (1976): *„The Arbitrage Theory of Capital Asset Pricing“*. In: **Journal of Economic Theory**, Vol. 13, Issue 3, S. 341–360.  
   Cochrane, John H. (2005): *Asset Pricing: Revised Edition*. Princeton: Princeton University Press.
@@ -132,7 +143,7 @@ Dieses Verzeichnis dient der wissenschaftlichen und faktischen Nachvollziehbarke
 
 ---
 
-### Kapitel 12 & 14: Startkapital, Bürgerfonds & Realitätscheck
+### Kapitel 13 & 15: Startkapital, Bürgerfonds & Realitätscheck
 * **Norwegischer Staatsfonds (~22 Bio. NOK / ~2,3–2,4 Bio. USD; 3-%-Entnahmeregel *Handlingsregelen*):**  
   Norges Bank Investment Management (NBIM, 2025/2026): Quartals- und Jahresberichte des *Government Pension Fund Global* ([nbim.no](https://www.nbim.no)).
 * **Konzepte zu Bürger-Kapitalfonds (*Social Wealth Funds*) & Startkapital (*Baby Bonds*):**  
@@ -145,4 +156,4 @@ Dieses Verzeichnis dient der wissenschaftlichen und faktischen Nachvollziehbarke
 
 ---
 
-[⬅️ Zurück zum Epilog](16_epilog_das_offene_tor.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md)
+[⬅️ Zurück zum Epilog](17_epilog_das_offene_tor.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md)

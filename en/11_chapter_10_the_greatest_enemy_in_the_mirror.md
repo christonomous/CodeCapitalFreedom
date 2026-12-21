@@ -1,7 +1,7 @@
-# Chapter 9: The Greatest Enemy in the Mirror
+# Chapter 10: The Greatest Enemy in the Mirror
 ### *The Problem of Greed – and How Code Protects Humans From Themselves*
 
-[⬅️ Back](09_chapter_8_a_level_playing_field.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](11_chapter_10_the_invisible_infrastructure.md)
+[⬅️ Back](10_chapter_9_a_level_playing_field.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](12_chapter_11_the_invisible_infrastructure.md)
 
 ---
 
@@ -125,4 +125,4 @@ Because this book encourages people to understand financial markets and open alg
 
 ---
 
-[⬅️ Back](09_chapter_8_a_level_playing_field.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: The Invisible Infrastructure](11_chapter_10_the_invisible_infrastructure.md)
+[⬅️ Back](10_chapter_9_a_level_playing_field.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: The Invisible Infrastructure](12_chapter_11_the_invisible_infrastructure.md)

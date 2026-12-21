@@ -1,7 +1,7 @@
-# Kapitel 14: Der Realitätscheck
+# Kapitel 15: Der Realitätscheck
 ### *Reale Vorbilder, ehrliche Zahlen und was wir heute sofort tun können*
 
-[⬅️ Zurück zu Kapitel 13](14_kapitel_13_eine_welt_jenseits_der_erpressbarkeit.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter zum Epilog](16_epilog_das_offene_tor.md)
+[⬅️ Zurück zu Kapitel 14](15_kapitel_14_eine_welt_jenseits_der_erpressbarkeit.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter zum Epilog](17_epilog_das_offene_tor.md)
 
 ---
 
@@ -108,4 +108,4 @@ Die Bausteine stehen bereits in der Welt. Es liegt an uns, sie zusammenzusetzen.
 
 ---
 
-[⬅️ Zurück zu Kapitel 13](14_kapitel_13_eine_welt_jenseits_der_erpressbarkeit.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter zum Epilog: Das offene Tor](16_epilog_das_offene_tor.md)
+[⬅️ Zurück zu Kapitel 14](15_kapitel_14_eine_welt_jenseits_der_erpressbarkeit.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter zum Epilog: Das offene Tor](17_epilog_das_offene_tor.md)

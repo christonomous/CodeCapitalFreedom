@@ -26,6 +26,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
     BaseDocTemplate,
+    Flowable,
     Frame,
     HRFlowable,
     NextPageTemplate,
@@ -379,22 +380,22 @@ def make_styles():
         "TOCLevel0": ParagraphStyle(
             "TOCLevel0",
             fontName="Sans-Bold",
-            fontSize=8.8,
-            leading=12.0,
+            fontSize=8.6,
+            leading=11.4,
             textColor=ACCENT,
             leftIndent=0,
-            spaceBefore=4.5,
-            spaceAfter=1.5,
+            spaceBefore=4.0,
+            spaceAfter=1.2,
         ),
         "TOCLevel1": ParagraphStyle(
             "TOCLevel1",
             fontName="Body",
-            fontSize=8.5,
-            leading=11.5,
+            fontSize=8.3,
+            leading=10.9,
             textColor=NAVY,
             leftIndent=8,
             firstLineIndent=-8,
-            spaceAfter=1.5,
+            spaceAfter=1.1,
         ),
         "BibItem": ParagraphStyle(
             "BibItem",
@@ -408,6 +409,19 @@ def make_styles():
             spaceAfter=4,
         ),
     }
+
+
+class SetChapterHeader(Flowable):
+    """Zero-height flowable that updates running header before a chapter page renders."""
+
+    def __init__(self, title: str):
+        super().__init__()
+        self.title = title
+        self.width = 0
+        self.height = 0
+
+    def draw(self):
+        pass
 
 
 class BookDocTemplate(BaseDocTemplate):
@@ -489,6 +503,9 @@ class BookDocTemplate(BaseDocTemplate):
         self._bookmark_counter = 0
 
     def afterFlowable(self, flowable):
+        if isinstance(flowable, SetChapterHeader):
+            self.current_chapter = flowable.title
+            return
         if isinstance(flowable, Paragraph):
             style = flowable.style.name
             if style == "PartTitle":
@@ -814,17 +831,18 @@ def build_edition(lang: str, version: str, outdir: str):
             ("04_kapitel_3_das_jahrhundert_der_maschinen.md", None),
             ("05_kapitel_4_das_extremismus_paradoxon.md", None),
             ("06_kapitel_5_was_geld_wirklich_ist.md", ("Teil II", "Die Mechanik des Finanzsystems", "Entmystifizierung & Grenzen")),
-            ("07_kapitel_6_trading_verstehen_schmiermittel_statt_spielbank.md", None),
-            ("08_kapitel_7_die_stimmen_des_kapitals.md", None),
-            ("09_kapitel_8_waffengleichheit_fuer_jedermann.md", ("Teil III", "Das Werkzeug der Befreiung", "Mathematik, Psychologie & Schutz")),
-            ("10_kapitel_9_der_groesste_feind_im_spiegel_gier.md", None),
-            ("11_kapitel_10_die_unsichtbare_infrastruktur.md", None),
-            ("12_kapitel_11_das_gesetz_der_abnehmenden_marge.md", ("Teil IV", "Das Gemeinwohl", "Realitätscheck & Zukunft der Menschheit")),
-            ("13_kapitel_12_die_unbequemsten_fragen.md", None),
-            ("14_kapitel_13_eine_welt_jenseits_der_erpressbarkeit.md", None),
-            ("15_kapitel_14_der_realitaetscheck.md", None),
-            ("16_epilog_das_offene_tor.md", None),
-            ("17_quellen_und_literaturverzeichnis.md", None),
+            ("07_kapitel_6_die_physik_des_geldes.md", None),
+            ("08_kapitel_7_trading_verstehen_schmiermittel_statt_spielbank.md", None),
+            ("09_kapitel_8_die_stimmen_des_kapitals.md", None),
+            ("10_kapitel_9_waffengleichheit_fuer_jedermann.md", ("Teil III", "Das Werkzeug der Befreiung", "Mathematik, Psychologie & Schutz")),
+            ("11_kapitel_10_der_groesste_feind_im_spiegel_gier.md", None),
+            ("12_kapitel_11_die_unsichtbare_infrastruktur.md", None),
+            ("13_kapitel_12_das_gesetz_der_abnehmenden_marge.md", ("Teil IV", "Das Gemeinwohl", "Realitätscheck & Zukunft der Menschheit")),
+            ("14_kapitel_13_die_unbequemsten_fragen.md", None),
+            ("15_kapitel_14_eine_welt_jenseits_der_erpressbarkeit.md", None),
+            ("16_kapitel_15_der_realitaetscheck.md", None),
+            ("17_epilog_das_offene_tor.md", None),
+            ("18_quellen_und_literaturverzeichnis.md", None),
         ]
     else:
         book_title = "Code, Capital & Freedom"
@@ -838,17 +856,18 @@ def build_edition(lang: str, version: str, outdir: str):
             ("04_chapter_3_the_century_of_machines.md", None),
             ("05_chapter_4_the_extremism_paradox.md", None),
             ("06_chapter_5_what_money_really_is.md", ("Part II", "The Mechanics of the Financial System", "Demystification & Limits")),
-            ("07_chapter_6_understanding_trading.md", None),
-            ("08_chapter_7_the_voices_of_capital.md", None),
-            ("09_chapter_8_a_level_playing_field.md", ("Part III", "The Tool of Liberation", "Mathematics, Psychology & Protection")),
-            ("10_chapter_9_the_greatest_enemy_in_the_mirror.md", None),
-            ("11_chapter_10_the_invisible_infrastructure.md", None),
-            ("12_chapter_11_the_law_of_diminishing_margins.md", ("Part IV", "The Common Good", "Reality Check & Future of Humanity")),
-            ("13_chapter_12_the_hardest_questions.md", None),
-            ("14_chapter_13_a_world_beyond_blackmail.md", None),
-            ("15_chapter_14_the_reality_check.md", None),
-            ("16_epilogue_the_open_gate.md", None),
-            ("17_sources_and_bibliography.md", None),
+            ("07_chapter_6_the_physics_of_money.md", None),
+            ("08_chapter_7_understanding_trading.md", None),
+            ("09_chapter_8_the_voices_of_capital.md", None),
+            ("10_chapter_9_a_level_playing_field.md", ("Part III", "The Tool of Liberation", "Mathematics, Psychology & Protection")),
+            ("11_chapter_10_the_greatest_enemy_in_the_mirror.md", None),
+            ("12_chapter_11_the_invisible_infrastructure.md", None),
+            ("13_chapter_12_the_law_of_diminishing_margins.md", ("Part IV", "The Common Good", "Reality Check & Future of Humanity")),
+            ("14_chapter_13_the_hardest_questions.md", None),
+            ("15_chapter_14_a_world_beyond_blackmail.md", None),
+            ("16_chapter_15_the_reality_check.md", None),
+            ("17_epilogue_the_open_gate.md", None),
+            ("18_sources_and_bibliography.md", None),
         ]
 
     doc = BookDocTemplate(
@@ -888,13 +907,23 @@ def build_edition(lang: str, version: str, outdir: str):
     story.append(PageBreak())
 
     for idx, (fname, part_info) in enumerate(chapters):
+        fpath = os.path.join(ROOT, lang, fname)
+        # Extract H1 title upfront so running header is exact even on chapter-opening pages
+        first_h1 = ""
+        for raw_l in open(fpath, encoding="utf-8"):
+            if raw_l.startswith("# "):
+                first_h1 = raw_l[2:].strip()
+                break
         if part_info is not None:
             add_part_divider(story, part_info[0], part_info[1], part_info[2], styles)
+            story.append(SetChapterHeader(first_h1))
         elif idx > 0:
+            story.append(SetChapterHeader(first_h1))
             story.append(PageBreak())
+        else:
+            story.append(SetChapterHeader(first_h1))
 
-        fpath = os.path.join(ROOT, lang, fname)
-        is_bib = fname.startswith("17_")
+        is_bib = fname.startswith("18_")
         story.extend(parse_markdown_file(fpath, styles, is_bib=is_bib))
 
     doc.multiBuild(story)

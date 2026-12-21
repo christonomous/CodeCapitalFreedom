@@ -1,7 +1,7 @@
-# Chapter 14: The Reality Check
+# Chapter 15: The Reality Check
 ### *Real-World Proof Points, Honest Numbers, and What We Can Do Today*
 
-[⬅️ Back to Chapter 13](14_chapter_13_a_world_beyond_blackmail.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Epilogue](16_epilogue_the_open_gate.md)
+[⬅️ Back to Chapter 14](15_chapter_14_a_world_beyond_blackmail.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Epilogue](17_epilogue_the_open_gate.md)
 
 ---
 
@@ -108,4 +108,4 @@ The building blocks already exist in the world. It is up to us to assemble them.
 
 ---
 
-[⬅️ Back to Chapter 13](14_chapter_13_a_world_beyond_blackmail.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Epilogue: The Open Gate](16_epilogue_the_open_gate.md)
+[⬅️ Back to Chapter 14](15_chapter_14_a_world_beyond_blackmail.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Epilogue: The Open Gate](17_epilogue_the_open_gate.md)

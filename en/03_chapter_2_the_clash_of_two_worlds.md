@@ -1,5 +1,5 @@
 # Chapter 2: The Clash of Two Worlds
-### *Between Planned Economy and Predatory Capitalism – A Personal Path to Truth*
+### *Between Planned Economy and Unchecked Capitalism – A Personal Path to a Solution*
 
 [⬅️ Back to Chapter 1](02_chapter_1_the_hamster_wheel_of_existential_fear.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue to Chapter 3](04_chapter_3_the_century_of_machines.md)
 
@@ -87,7 +87,7 @@ Above all, the startup had one fatal systemic design flaw: **it only worked if E
 
 ---
 
-## 4. The Birth of the Trojan Horse: "I Have to Help Myself"
+## 4. A New, Constructive Path: "I Have to Help Myself"
 
 The failure of Ecosis was painful, but it was the most healing lesson of my life. For more than a decade I had studied Universal Basic Income intensely—and eventually I faced an uncomfortable truth: **the way it is debated politically today, it simply does not work. Nobody is coming to save me. I have to help myself.**
 
@@ -103,12 +103,12 @@ Along the way I quickly learned two equally tough and liberating truths:
 
 Such a system must accomplish two things:
 1. **Help the individual today:** Through open, locally verifiable code, active risk control, and hard guardrails, it enables genuine self-help right now—independent of political majorities.
-2. **Scale for the collective:** The more people participate through transparent, regulated, and scalable multi-strategy structures, the more the extractive power of individual financial oligarchs shrinks.
+2. **Scale for the collective:** The more people participate through transparent, regulated, and scalable multi-strategy structures, the more balanced, liquid, and resilient the overall system becomes for everyone.
 
-Along this long road, I left my naive ideology behind. I am no longer a left-wing dreamer and no blind speculator.  
-I seek—and work out together with you in this book—a **sober, factual, mathematically verifiable solution for the world we actually live in**.
+Along this long road, I left ideology behind. I do not want to fight anyone or take anything away from anyone—I am no longer a left-wing dreamer and no blind speculator.  
+I seek—and work out together with you in this book—a **sober, factual, constructive solution for everyone out there**.
 
-That is the **Trojan Horse of Capital**: we do not fight the system with slogans; we use its own incorruptible logic—active, scientifically validated strategies, the compounding of productive capital, and the discipline of open code—to free ourselves from dependency step by step.
+That is the heart of this approach: we fight no one with slogans; instead, we use the proven, transparent logic of markets—active, scientifically validated strategies, the compounding of productive capital, and the discipline of open code—to open up greater security and freedom for everyone step by step.
 
 ---
 

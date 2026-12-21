@@ -1,7 +1,7 @@
-# Chapter 12: The Hardest Questions
+# Chapter 13: The Hardest Questions
 ### *Starting Capital, Inflation, and Who Actually Does the Work – Honest Answers Instead of Utopia*
 
-[⬅️ Back](12_chapter_11_the_law_of_diminishing_margins.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](14_chapter_13_a_world_beyond_blackmail.md)
+[⬅️ Back](13_chapter_12_the_law_of_diminishing_margins.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue](15_chapter_14_a_world_beyond_blackmail.md)
 
 ---
 
@@ -77,7 +77,7 @@ That is not an economic collapse—**it is the correction of a centuries-old dis
 
 ---
 
-## 4. Three More Tough Objections: An AI Bubble, Global Scope, and Protection Against Plunder
+## 4. Three More Tough Objections: An AI Bubble, Global Scope, and Institutional Safeguards
 
 ### What If an AI Bubble Bursts or a "Lost Decade" Hits?
 A serious system must never assume endless fair-weather bull markets. After the dot-com bubble burst in 2000, the tech-heavy Nasdaq plunged roughly **78%** and took nearly **15 years** to reclaim its peak; Japan's stock market took **34 years** after 1989. Anyone putting their basic income blindly 100% into overheated tech or AI stocks gets wiped out in such a downturn.  
@@ -87,11 +87,11 @@ A serious system must never assume endless fair-weather bull markets. After the 
 An honest author names their boundaries: the data, brokerage infrastructures, and regulatory frameworks in this book focus on **Phase 1—developed, digitally connected economies**, because empirical data there is reliably auditable and AI disruption of the middle class is hitting right now.  
 Yet the vision does not stop there: in **Phase 2**, this very open, smartphone-accessible, locally verifiable financial infrastructure becomes an **export blueprint for the Global South**. Precisely in countries suffering 30% to 100% local inflation and over a billion unbanked adults, as little as **$50 to $100 per month** can eradicate extreme poverty completely.
 
-### What If Governments or Big Banks Shut It Down or Loot Citizen Funds?
-History unfortunately shows that centralized sovereign funds can be looted in corrupt states. The defense is not a political battle, but clean system architecture:
-1. **Individual Ring-Fenced Ownership Instead of a Central State Slush Fund:** Capital belongs directly to the individual citizen (like regulated personal custody accounts or individualized pension accounts)—no politician gets keys to a single central pot.
-2. **Local Open-Source Code With No Kill Switch:** Regulators can shut down a single centralized company—they cannot simply ban open mathematics, locally runnable software, and democratic cooperatives backed by millions of citizens.
+### How Do We Prevent Mismanagement or Abuse in Large Capital Pools?
+History shows that centralized funds with weak oversight can suffer from mismanagement or political interference. The solution is not a political fight, but clean, transparent system architecture:
+1. **Individual Ring-Fenced Ownership Instead of One Central Pot:** Capital belongs directly to the individual citizen (like regulated personal custody accounts or individualized pension accounts)—no single institution holds unilateral control over everyone's assets.
+2. **Open Code & Regulated Diversity:** Transparent, locally verifiable open-source code combined with strictly regulated, client-owned cooperatives builds trust through auditability rather than concentrated authority.
 
 ---
 
-[⬅️ Back](12_chapter_11_the_law_of_diminishing_margins.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: Chapter 13: A World Beyond Blackmail](14_chapter_13_a_world_beyond_blackmail.md)
+[⬅️ Back](13_chapter_12_the_law_of_diminishing_margins.md) | [📖 Table of Contents](00_table_of_contents.md) | [➡️ Continue: Chapter 14: A World Beyond Blackmail](15_chapter_14_a_world_beyond_blackmail.md)

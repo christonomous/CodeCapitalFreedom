@@ -1,7 +1,7 @@
-# Kapitel 12: Die unbequemsten Fragen
+# Kapitel 13: Die unbequemsten Fragen
 ### *Startkapital, Inflation und wer eigentlich die Arbeit macht – ehrliche Antworten statt Utopie*
 
-[⬅️ Zurück](12_kapitel_11_das_gesetz_der_abnehmenden_marge.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](14_kapitel_13_eine_welt_jenseits_der_erpressbarkeit.md)
+[⬅️ Zurück](13_kapitel_12_das_gesetz_der_abnehmenden_marge.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](15_kapitel_14_eine_welt_jenseits_der_erpressbarkeit.md)
 
 ---
 
@@ -77,7 +77,7 @@ Das ist kein Zusammenbruch der Wirtschaft – **es ist die Korrektur einer jahrh
 
 ---
 
-## 4. Drei weitere harte Einwände: KI-Blase, globaler Fokus und Schutz vor Plünderung
+## 4. Drei weitere harte Einwände: KI-Blase, globaler Fokus und institutionelle Sicherheit
 
 ### Was, wenn eine KI-Blase platzt oder ein „verlorenes Jahrzehnt“ kommt?
 Ein seriöses System darf sich niemals auf ewige Schönwetter-Börsen verlassen. Nach dem Platzen der Dotcom-Blase 2000 stürzte der Technologie-Index Nasdaq um rund **78 %** ab und brauchte fast **15 Jahre** bis zum alten Hoch; der japanische Aktienmarkt brauchte nach 1989 sogar **34 Jahre**. Wer sein Grundeinkommen blind zu 100 % in überhitzte Technologie- oder KI-Aktien legt, geht in einer solchen Krise unter.  
@@ -87,11 +87,11 @@ Ein seriöses System darf sich niemals auf ewige Schönwetter-Börsen verlassen.
 Ein ehrlicher Autor benennt seine Grenzen: Die Daten, Broker-Infrastrukturen und Rechtsrahmen dieses Buches fokussieren sich auf **Phase 1 – die entwickelten, digital vernetzten Volkswirtschaften**, weil dort die Datenlage verlässlich prüfbar ist und die KI-Verdrängung der Mittelschicht jetzt akut stattfindet.  
 Doch die Vision endet dort nicht: In **Phase 2** wird genau diese offene, smartphonebasierte und lokal überprüfbare Finanz-Infrastruktur zum **Exportmodell für den Globalen Süden**. Gerade in Ländern mit 30 bis 100 % lokaler Inflation und über einer Milliarde Menschen ohne klassisches Bankkonto können schon **50 bis 100 USD pro Monat** extreme Armut vollständig beenden.
 
-### Was, wenn Staaten oder Großbanken das System abschalten oder Bürgerfonds plündern?
-Die Geschichte zeigt leider, dass zentrale Staatsfonds in korrupten Ländern geplündert werden können. Die Gegenwehr ist kein politischer Kampf, sondern saubere Systemarchitektur:
-1. **Persönliches Sondervermögen statt zentraler Staats-Kasse:** Kapital gehört unmittelbar dem einzelnen Bürger (wie bei regulierten Privatdepots oder individualisierten Rentenkonten) – kein Politiker hat Zugriff auf einen zentralen Einheits-Topf.
-2. **Lokaler Open-Source-Code ohne Abschaltknopf:** Eine einzelne Firma kann man regulieren oder schließen – offene Mathematik, lokal ausführbare Software und demokratische Genossenschaften mit Millionen Bürgern lassen sich nicht einfach verbieten.
+### Wie verhindert man Missbrauch oder Fehlverwaltung bei großen Kapitalpools?
+Die Geschichte zeigt, dass zentrale Fonds bei schwacher Kontrolle missbraucht oder fehlverwaltet werden können. Die Lösung dafür ist kein politischer Konflikt, sondern saubere, transparente Systemarchitektur:
+1. **Persönliches Sondervermögen statt zentralem Einheits-Topf:** Kapital gehört unmittelbar dem einzelnen Bürger (wie bei regulierten Privatdepots oder individualisierten Rentenkonten) – niemand hat einseitigen Zugriff auf fremdes Vermögen.
+2. **Offener Code & regulierte Vielfalt:** Transparenter, lokal prüfbarer Open-Source-Code und streng regulierte, kundengetragene Genossenschaften schaffen Vertrauen durch Überprüfbarkeit statt durch blinde Machtkonzentration.
 
 ---
 
-[⬅️ Zurück](12_kapitel_11_das_gesetz_der_abnehmenden_marge.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Kapitel 13: Eine Welt jenseits der Erpressbarkeit](14_kapitel_13_eine_welt_jenseits_der_erpressbarkeit.md)
+[⬅️ Zurück](13_kapitel_12_das_gesetz_der_abnehmenden_marge.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Kapitel 14: Eine Welt jenseits der Erpressbarkeit](15_kapitel_14_eine_welt_jenseits_der_erpressbarkeit.md)

@@ -1,7 +1,7 @@
-# Kapitel 10: Die unsichtbare Infrastruktur
+# Kapitel 11: Die unsichtbare Infrastruktur
 ### *Wenn Technik lautlos, legal und steuerschonend im Hintergrund dient*
 
-[⬅️ Zurück](10_kapitel_9_der_groesste_feind_im_spiegel_gier.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](12_kapitel_11_das_gesetz_der_abnehmenden_marge.md)
+[⬅️ Zurück](11_kapitel_10_der_groesste_feind_im_spiegel_gier.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](13_kapitel_12_das_gesetz_der_abnehmenden_marge.md)
 
 ---
 
@@ -60,4 +60,4 @@ Wie fühlt sich eine solche Infrastruktur im Alltag an?
 
 ---
 
-[⬅️ Zurück](10_kapitel_9_der_groesste_feind_im_spiegel_gier.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Das Gesetz der abnehmenden Marge](12_kapitel_11_das_gesetz_der_abnehmenden_marge.md)
+[⬅️ Zurück](11_kapitel_10_der_groesste_feind_im_spiegel_gier.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Das Gesetz der abnehmenden Marge](13_kapitel_12_das_gesetz_der_abnehmenden_marge.md)

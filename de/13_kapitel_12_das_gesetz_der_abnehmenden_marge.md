@@ -1,7 +1,7 @@
-# Kapitel 11: Das Gesetz der abnehmenden Marge
-### *Warum nicht Arbitrage das Grundeinkommen zahlt – sondern der Tod der Wall-Street-Extraktion*
+# Kapitel 12: Das Gesetz der abnehmenden Marge
+### *Warum nicht Arbitrage das Grundeinkommen zahlt – sondern niedrigere Kosten und breitere Teilhabe*
 
-[⬅️ Zurück](11_kapitel_10_die_unsichtbare_infrastruktur.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](13_kapitel_12_die_unbequemsten_fragen.md)
+[⬅️ Zurück](12_kapitel_11_die_unsichtbare_infrastruktur.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](14_kapitel_13_die_unbequemsten_fragen.md)
 
 ---
 
@@ -35,7 +35,7 @@ Wer behauptet, man könne ein weltweites Grundeinkommen für acht Milliarden Men
 
 Bedeutet diese Erkenntnis, dass das Projekt gescheitert ist? **Ganz im Gegenteil – erst jetzt wird es mathematisch unangreifbar!**
 
-Erinnern Sie sich an unsere Kern-Metapher aus Kapitel 6: **Man kann kein Motoröl essen.**  
+Erinnern Sie sich an unsere Kern-Metapher aus Kapitel 7: **Man kann kein Motoröl essen.**  
 Der Fehler bestand nur darin, die Haupt-Einkommensquelle im *Motoröl* (kurzfristige Arbitrage) statt im *Motor* (Produktivkapital) zu suchen!
 
 Denn wo liegen tatsächlich die **Dutzenden Billionen Dollar**, die Jahr für Jahr real erwirtschaftet werden – und die durch die KI-Revolution weiter explodieren?  
@@ -55,12 +55,12 @@ SÄULE 2: DER AKTIVE BLASENSCHUTZ (Scharfes Long/Short-Quant-Trading)
    - Systematische Trendfolge (CTAs / Crisis Alpha nach Hurst et al. 2017),
      Mean Reversion & Volatility Harvesting – schützt vor KI-Blasen & Crashs!
    - Streng validiert durch lokale Open-Source-KI (CPCV, Monte Carlo)
-   - Gesetz der abnehmenden Marge (Delta P -> 0) schrumpft die
-     PARASITÄREN EXTRAKTIONSMARGEN der Wall Street gegen null
+   - Gesetz der abnehmenden Marge (Delta P -> 0) schrumpft
+     HOHE VERMITTLUNGS- UND GEBÜHRENMARGEN gegen null
                                  =
 RESULTAT: DIE KRISENFESTE BÜRGER-DIVIDENDE
    - Der reale Ertrag der Weltwirtschaft fließt nahezu verlustfrei an die
-     Menschen – aktiv geschützt gegen Blasen, Crash-Panik und Gebührenraub.
+     Menschen – aktiv geschützt gegen Blasen, Crash-Panik und hohe Kosten.
 ```
 
 ---
@@ -69,11 +69,11 @@ RESULTAT: DIE KRISENFESTE BÜRGER-DIVIDENDE
 
 Jetzt entfaltet das **Gesetz der abnehmenden Marge ($\lim_{N \to \infty} \Delta P = 0$)** seine eigentliche, gewaltige gesellschaftliche Sprengkraft:
 
-* **In der alten Welt** (wenige Großbanken, intransparente Produkte, emotionale Privatanleger) schöpfen Finanzintermediäre gigantische Margen ab – über 1,5 bis 2,5 % jährliche Fondsgebühren, überzogene Geld-Brief-Spannen, Front-Running und Panikverkäufe im Crash.
-* **In der neuen Welt** (offener Code, transparente Märkte, Frequent Batch Auctions, genossenschaftliche Strukturen wie Vanguard) drückt der Wettbewerb genau diese **Extraktionsmargen gegen null**.
+* **In der alten Welt** (wenige große Anbieter, intransparente Produkte, emotionale Privatanleger) gehen durch 1,5 bis 2,5 % jährliche Fondsgebühren, breite Geld-Brief-Spannen, ungünstige Orderausführung und Panikverkäufe im Crash enorme Erträge verloren.
+* **In der neuen Welt** (offener Code, transparente Märkte, Frequent Batch Auctions, kundengetragene Strukturen wie Vanguard) drückt gesunder Wettbewerb genau diese **Reibungs- und Vermittlungskosten gegen null**.
 
-Das System explodiert also nicht, wenn Millionen Menschen mitmachen. **Es demokratisiert die Eigentumsrendite der Weltwirtschaft!**  
-Die Gewinne, die beim einzelnen Menschen ankommen, sind kein „abgezocktes Geld“ anderer Trader – sondern der gerechte Anteil an den realen Wertschöpfungs- und Automatisierungsgewinnen unserer Zivilisation.
+Das System explodiert also nicht, wenn Millionen Menschen mitmachen – und es nimmt auch niemandem etwas weg. **Es öffnet die Eigentumsrendite der Weltwirtschaft für alle!**  
+Die Erträge, die beim einzelnen Menschen ankommen, entstehen nicht auf Kosten anderer, sondern aus dem fairen Anteil an den realen Wertschöpfungs- und Produktivitätsgewinnen unserer Zivilisation.
 
 Doch an genau diesem Punkt stellt jeder ehrliche Leser die **allerschwierigste und wichtigste Frage des gesamten Buches**:  
 *„Das klingt ökonomisch endlich logisch – aber woher nimmt ein Mensch mit 500 Euro auf dem Konto das Startkapital für diesen Motor?!“*
@@ -82,4 +82,4 @@ Diese Frage – zusammen mit Inflation und dem Problem ungeliebter Arbeit – be
 
 ---
 
-[⬅️ Zurück](11_kapitel_10_die_unsichtbare_infrastruktur.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Kapitel 12: Die unbequemsten Fragen](13_kapitel_12_die_unbequemsten_fragen.md)
+[⬅️ Zurück](12_kapitel_11_die_unsichtbare_infrastruktur.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Kapitel 13: Die unbequemsten Fragen](14_kapitel_13_die_unbequemsten_fragen.md)

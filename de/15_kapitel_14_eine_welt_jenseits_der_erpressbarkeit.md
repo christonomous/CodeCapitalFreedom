@@ -1,7 +1,7 @@
-# Kapitel 13: Eine Welt jenseits der Erpressbarkeit
+# Kapitel 14: Eine Welt jenseits der Erpressbarkeit
 ### *Das Erwachen der schöpferischen Gesellschaft*
 
-[⬅️ Zurück](13_kapitel_12_die_unbequemsten_fragen.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](15_kapitel_14_der_realitaetscheck.md)
+[⬅️ Zurück](14_kapitel_13_die_unbequemsten_fragen.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter](16_kapitel_15_der_realitaetscheck.md)
 
 ---
 
@@ -12,7 +12,7 @@ Jahrzehntelang scheiterten Debatten über das bedingungslose Grundeinkommen an e
 * Die Befürworter sprachen vor allem von höheren Einkommensteuern, neuer Umverteilung und staatlichen Behörden.
 * Die Gegner warnten zu Recht, dass überhöhte Steuern Leistungsträger vertreiben, Unternehmen schwächen und Bürger vollständig von der jeweiligen Haushaltslage und Regierungslaune abhängig machen.
 
-Wenn das Fundament menschlicher Grundsicherung jedoch nicht auf permanenter Steuer-Konfiskation beruht, sondern **aus demokratisiertem Eigentum am produktiven Kapital der KI-Ära und einer gebührenfreien, algorithmisch geschützten Infrastruktur erwächst**, ändert sich das gesamte Vorzeichen:
+Wenn das Fundament menschlicher Grundsicherung jedoch nicht auf immer neuen Steuererhöhungen beruht, sondern **aus breiter Teilhabe am produktiven Kapital der KI-Ära und einer kostengünstigen, algorithmisch geschützten Infrastruktur erwächst**, ändert sich das gesamte Vorzeichen:
 
 > **Es ist keine Almosenzahlung des Staates.**  
 > **Es ist die natürliche Dividende des Menschen an der fortschreitenden Automatisierung seiner Zivilisation.**
@@ -51,4 +51,4 @@ Der Mensch wird endlich von einem Getriebenen der Existenzangst zurückgeführt 
 
 ---
 
-[⬅️ Zurück](13_kapitel_12_die_unbequemsten_fragen.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Kapitel 14: Der Realitätscheck](15_kapitel_14_der_realitaetscheck.md)
+[⬅️ Zurück](14_kapitel_13_die_unbequemsten_fragen.md) | [📖 Inhaltsverzeichnis](00_inhaltsverzeichnis.md) | [➡️ Weiter: Kapitel 15: Der Realitätscheck](16_kapitel_15_der_realitaetscheck.md)
