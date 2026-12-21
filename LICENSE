@@ -1,0 +1,29 @@
+# License
+
+## Book Content (`de/`, `en/`, `cover_a4.jpg`, PDF Releases)
+
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**
+
+Copyright (c) 2026 Christopher Müller (Initiator)  
+Canonical Repository: https://github.com/christonomous/CodeCapitalFreedom
+
+You are free to:
+- **Share** — copy and redistribute the material in any medium or format for **non-commercial** purposes.
+- **Adapt** — remix, transform, and build upon the material for **non-commercial** purposes.
+
+Under the following terms:
+- **Attribution (BY)** — You must give appropriate credit to the initiator (**Christopher Müller**) and link to the canonical repository (`https://github.com/christonomous/CodeCapitalFreedom`), provide a link to the license, and indicate if changes were made.
+- **NonCommercial (NC)** — You may **not** use the material for commercial purposes (including paid reprints, paid e-books, commercial courses, or monetized redistribution) without prior written permission from the initiator.
+- **ShareAlike (SA)** — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
+
+Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+> **Community Note:** This book is intentionally published as a living **Open Book**. If you want to improve, challenge, fact-check, or expand the text, please contribute directly via Issues or Pull Requests in this canonical repository so that all readers benefit from one shared, up-to-date edition.
+
+---
+
+## Build Scripts & Tooling (`scripts/`, `.github/`)
+
+The build tooling and automation scripts in this repository are licensed under the **MIT License**:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of the build scripts and associated tooling files, to deal in them without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, subject to including the above copyright notice and this permission notice.

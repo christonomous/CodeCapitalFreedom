@@ -12,3 +12,7 @@ No fairy-tale returns, no ideology, no jargon. Just honest math, real-world evid
 
 - 🇬🇧 **[Read the English Edition](en/00_table_of_contents.md)**
 - 🇩🇪 **[Deutsche Ausgabe lesen](de/00_inhaltsverzeichnis.md)**
+
+---
+
+*Living Open Book (`v1.0`) — free to read and share under [CC BY-NC-SA 4.0](LICENSE). Fact-checks, counterarguments, and pull requests are welcome directly in this repository ([Contributing](CONTRIBUTING.md)).*

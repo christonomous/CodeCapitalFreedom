@@ -1,0 +1,5 @@
+# Generated PDF builds (attached to GitHub Releases instead of bloating git history)
+dist/
+__pycache__/
+*.pyc
+.DS_Store

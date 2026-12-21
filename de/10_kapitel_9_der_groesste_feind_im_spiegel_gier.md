@@ -85,7 +85,7 @@ Institutionell ausgereifte *Hardcoded Guardrails* arbeiten deshalb deutlich inte
                                        v
          =============================================================
          |        INTELLIGENTE SCHUTZLEITPLANKEN (GUARDRAILS)        |
-         |  - Pflicht-Paper-Trading & harte Live-Sicherheits-Interlocks
+         |  - Pflicht-Paper-Trading & harte Sicherheits-Interlocks   |
          |  - Striktes Hebelverbot / feste Max-Drawdown-Budgets      |
          |  - Dynamisches Volatility Targeting & Risikobudgets       |
          |  - Zeitlich gestreute / Batch-Ausführung gegen Front-Run  |

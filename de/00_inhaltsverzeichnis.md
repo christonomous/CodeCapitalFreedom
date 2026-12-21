@@ -9,6 +9,7 @@
 
 ## 📖 Inhaltsverzeichnis
 
+* [Über dieses Open Book, Lizenz & rechtliche Hinweise](00b_ueber_dieses_buch_und_hinweise.md)
 * [Prolog: Das leise Gefängnis im Kopf](01_prolog_das_leise_gefaengnis_im_kopf.md)
 
 ### Teil I: Die Diagnose – Das gefesselte Potenzial

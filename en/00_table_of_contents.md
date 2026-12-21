@@ -9,6 +9,7 @@
 
 ## 📖 Table of Contents
 
+* [About This Open Book, License & Legal Disclaimer](00b_about_this_book_and_disclaimer.md)
 * [Prologue: The Quiet Prison in the Mind](01_prologue_the_quiet_prison_in_the_mind.md)
 
 ### Part I: The Diagnosis – Fettered Potential
