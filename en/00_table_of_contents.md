@@ -1,5 +1,5 @@
 # Code, Capital & Freedom
-### How We Use Open Algorithms and Global Capital Markets to Liberate Humanity
+### Financial Sovereignty in the Age of AI
 
 ---
 

@@ -77,11 +77,13 @@ def register_fonts():
         "Body-Italic": [
             "/usr/share/fonts/truetype/gelasio-zorin-os/Gelasio-Italic.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
         ],
         "Body-BoldItalic": [
             "/usr/share/fonts/truetype/gelasio-zorin-os/Gelasio-BoldItalic.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSerif-BoldItalic.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSerif-BoldItalic.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
         ],
         "Sans": [
@@ -96,6 +98,7 @@ def register_fonts():
         ],
         "Sans-Italic": [
             "/usr/share/fonts/truetype/inter-zorin-os/Inter-Italic.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Italic.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
         ],
         "Math": [
@@ -105,6 +108,7 @@ def register_fonts():
         "Mono": [
             "/usr/share/fonts/truetype/jetbrains-mono-zorin-os/JetBrainsMono-Regular.ttf",
             "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationMono-Regular.ttf",
         ],
     }
 
@@ -817,7 +821,8 @@ def add_part_divider(story, label, title, subtitle, styles):
 def build_edition(lang: str, version: str, outdir: str):
     styles = make_styles()
     os.makedirs(outdir, exist_ok=True)
-    cover_path = os.path.join(ROOT, "cover_a4.jpg")
+    lang_cover = os.path.join(ROOT, f"cover_{lang}.jpg")
+    cover_path = lang_cover if os.path.exists(lang_cover) else os.path.join(ROOT, "cover_a4.jpg")
 
     if lang == "de":
         book_title = "Code, Kapital & Freiheit"

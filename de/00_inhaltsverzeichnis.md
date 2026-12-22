@@ -1,5 +1,5 @@
 # Code, Kapital & Freiheit
-### Wie wir offene Algorithmen und globale Kapitalmärkte nutzen, um den Menschen zu befreien
+### Finanzielle Souveränität im KI-Zeitalter
 
 ---
 

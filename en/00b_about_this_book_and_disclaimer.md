@@ -5,7 +5,7 @@
 ---
 
 ### Edition & Version
-* **Title:** *Code, Capital & Freedom – How We Use Open Algorithms and Global Capital Markets to Liberate Humanity*
+* **Title:** *Code, Capital & Freedom – Financial Sovereignty in the Age of AI*
 * **Edition:** Version 1.0 (Open Book Edition, 2026)
 * **Initiator:** Christopher Müller
 * **Canonical Repository (Open Book):** [github.com/christonomous/CodeCapitalFreedom](https://github.com/christonomous/CodeCapitalFreedom)

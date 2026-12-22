@@ -5,7 +5,7 @@
 ---
 
 ### Ausgabe & Stand
-* **Titel:** *Code, Kapital & Freiheit – Wie wir offene Algorithmen und globale Kapitalmärkte nutzen, um den Menschen zu befreien*
+* **Titel:** *Code, Kapital & Freiheit – Finanzielle Souveränität im KI-Zeitalter*
 * **Ausgabe:** Version 1.0 (Open Book Edition, 2026)
 * **Initiator:** Christopher Müller
 * **Offizielles Repository (Open Book):** [github.com/christonomous/CodeCapitalFreedom](https://github.com/christonomous/CodeCapitalFreedom)
