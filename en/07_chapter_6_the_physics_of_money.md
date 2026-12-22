@@ -25,9 +25,9 @@ Here $M$ is the money supply and $V$ is the **velocity of money**. A single doll
 
 ---
 
-## 2. Why Money Does Not Flow Like Heat – It Flows Like Gravity
+## 2. The Gravity of Money
 
-At this point, a wonderful intuitive hope arises: *If money behaves like a physical quantity—doesn't free exchange eventually distribute it evenly all by itself, just as heat diffuses from a hot object to a cold one?*
+At this point, a natural question arises: *If money is a free flow, why does it still keep accumulating in a handful of places instead of spreading evenly through fair exchange?*
 
 Physicists and mathematicians in the field of **econophysics** tested that exact question using statistical mechanics—most famously in the **Yard-Sale Model** (pioneered by Anirban Chakraborti and Brian Hayes, and brought to wide attention by mathematician **Bruce Boghosian**, *Scientific American*, 2019).
 
@@ -38,28 +38,23 @@ Imagine a closed society of a thousand completely free, autonomous individuals:
 * Repeatedly, two randomly selected people trade with each other on strictly fair 50/50 terms, staking a fixed fraction of the poorer participant's wealth.
 
 **The astonishing mathematical result:**  
-Even though every single transaction is completely fair, wealth does **not** spread evenly over time like heat! Instead, a phase transition inevitably occurs that physicists call **wealth condensation**: because every loss hits the smaller fortune proportionally harder than the larger one (the exact same mathematical asymmetry we will revisit in Chapter 10 on risk management), nearly all capital eventually concentrates in the hands of a tiny fraction of participants.
+Even though every single transaction is completely fair, wealth does **not** remain evenly distributed over time! Instead, a phase transition inevitably occurs that physicists call **wealth condensation**: because every loss hits the smaller fortune proportionally harder than the larger one (the exact same mathematical asymmetry we will revisit in Chapter 10 on risk management), nearly all capital eventually concentrates in the hands of a tiny fraction of participants.
 
-> **By nature, money does not behave like heat diffusion—it behaves like gravity: mass automatically attracts more mass.**
+> **By nature, money behaves like gravity: mass automatically attracts more mass.**
 
 That insight is not depressing—**it is deeply liberating.** Nobody curses gravity when they want to fly. Instead of complaining about gravity, engineers understand its laws—and build **wings** that generate lift.
 
 ```
 +-------------------------------------------------------------------------+
-|                    THE PHYSICS OF CAPITAL COMPARED                      |
+|                       THE GRAVITY OF CAPITAL                            |
 +-------------------------------------------------------------------------+
 
-  HEAT DIFFUSION (Intuition)          GRAVITY (Reality of Money)
-  --------------------------          --------------------------
-  Hot  ──────>  Cold                  Large Mass  <──────  Small Mass
-  (equalizes on its own)              (concentrates on its own)
-
-                        SOLUTION: ENGINEERING
-                        ---------------------
-  Do not fight natural laws – engineer lift instead:
-  1. Hard risk-of-ruin guardrails in code (prevent falling to zero)
-  2. Intelligent space-time routing through open markets
-  3. Broad participation in real productivity (the engine of the system)
+  NATURAL LAW: GRAVITY                ENGINEERING: LIFT
+  --------------------                -----------------
+  Large Mass  <──────  Small Mass     Wings instead of fighting gravity:
+  (capital concentrates               1. Hard risk-of-ruin guardrails
+   on its own)                        2. Space-time routing via markets
+                                      3. Broad share in real productivity
 ```
 
 ---
@@ -87,7 +82,7 @@ Complexity science calls this phenomenon **spontaneous order** (*emergence*). An
 If we look at money through the lens of physics, we must be equally rigorous about the **limits** of the analogy. Three scientific realities keep our architecture firmly grounded:
 
 1. **Complex Adaptive Systems, Not a Rigid Newtonian Clock:**  
-   An electron does not change its trajectory just because a physicist wrote down its equation. **Humans and markets do.** As financial economist **Andrew Lo** demonstrated in his *Adaptive Markets Hypothesis* (2017), financial markets are not deterministic planetary orbits, but living, evolving ecosystems. You cannot predict every single price tick—**yet just as in thermodynamics and fluid dynamics, probabilities, risk boundaries, and system stability can be modeled and engineered mathematically.**
+   An electron does not change its trajectory just because a physicist wrote down its equation. **Humans and markets do.** As financial economist **Andrew Lo** demonstrated in his *Adaptive Markets Hypothesis* (2017), financial markets are not deterministic planetary orbits, but living, evolving ecosystems. You cannot predict every single price tick—**yet just as in fluid dynamics, probabilities, risk boundaries, and system stability can be modeled and engineered mathematically.**
 2. **Conservation of Energy (No Perpetual Motion Machine):**  
    A power grid routes energy brilliantly across space and time, but it does not *create* energy. The same law holds in finance: smart liquidity routing boosts efficiency dramatically—yet the true "sun" powering the cycle is always the **real productivity** of people, enterprises, and machines.
 3. **Reserves Against Correlated Shocks:**  

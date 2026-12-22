@@ -25,9 +25,9 @@ Dabei steht $M$ für die Geldmenge und $V$ für die **Umlaufgeschwindigkeit** (*
 
 ---
 
-## 2. Warum Geld nicht wie Wärme fließt – sondern wie Gravitation
+## 2. Die Gravitation des Geldes
 
-An dieser Stelle liegt eine wunderbare, intuitive Hoffnung nahe: *Wenn Geld sich wie eine physikalische Größe verhält – verteilt es sich dann bei freiem Austausch nicht irgendwann von selbst gleichmäßig, so wie Wärme von einem heißen Körper zu einem kalten strömt?*
+An dieser Stelle liegt eine naheliegende Frage in der Luft: *Wenn Geld ein freier Fluss ist – warum sammelt es sich dann trotzdem immer wieder an wenigen Punkten an, statt sich bei fairem Austausch einfach gleichmäßig zu verteilen?*
 
 Genau diese Frage haben Physiker und Mathematiker im Forschungsfeld der **Ökonophysik** (*Econophysics*) mit den Methoden der statistischen Mechanik überprüft – am eindrucksvollsten im sogenannten **Yard-Sale-Modell** (entwickelt u. a. von Anirban Chakraborti, Brian Hayes und populär gemacht durch den Mathematiker **Bruce Boghosian**, *Scientific American*, 2019).
 
@@ -38,28 +38,23 @@ Stellen Sie sich eine geschlossene Gesellschaft aus tausend völlig freien, auto
 * Immer wieder handeln zwei zufällig ausgewählte Menschen zu absolut fairen Bedingungen (50/50-Chance) miteinander, wobei der Einsatz ein fester Bruchteil des Vermögens des jeweils ärmeren Teilnehmers ist.
 
 **Das verblüffende mathematische Ergebnis:**  
-Obwohl jeder einzelne Handel absolut fair ist, verteilt sich das Geld über längere Zeit **nicht** gleichmäßig wie Wärme! Stattdessen tritt unaufhaltsam ein Phasenübergang ein, den Physiker **Vermögens-Kondensation (*Wealth Condensation*)** nennen: Weil jeder Verlust das kleinere Vermögen prozentual härter trifft als das größere (genau dieselbe mathematische Asymmetrie, die wir in Kapitel 10 beim Risikomanagement wiedersehen werden), sammelt sich im Laufe der Zeit fast das gesamte Kapital bei einer winzigen Minderheit an.
+Obwohl jeder einzelne Handel absolut fair ist, bleibt das Geld über längere Zeit **nicht** gleichmäßig verteilt! Stattdessen tritt unaufhaltsam ein Phasenübergang ein, den Physiker **Vermögens-Kondensation (*Wealth Condensation*)** nennen: Weil jeder Verlust das kleinere Vermögen prozentual härter trifft als das größere (genau dieselbe mathematische Asymmetrie, die wir in Kapitel 10 beim Risikomanagement wiedersehen werden), sammelt sich im Laufe der Zeit fast das gesamte Kapital bei einer winzigen Minderheit an.
 
-> **Geld verhält sich von Natur aus nicht wie Wärmeleitung, sondern wie Gravitation: Masse zieht automatisch mehr Masse an.**
+> **Geld verhält sich von Natur aus wie Gravitation: Masse zieht automatisch mehr Masse an.**
 
 Diese Erkenntnis ist nicht deprimierend – **sie ist zutiefst befreiend.** Denn niemand verflucht die Schwerkraft, wenn er fliegen möchte. Statt über die Gravitation zu klagen, verstehen Ingenieure ihre Gesetze – und bauen **Tragflächen**, die Auftrieb erzeugen.
 
 ```
 +-------------------------------------------------------------------------+
-|                    DIE PHYSIK DES KAPITALS IM VERGLEICH                 |
+|                    DIE GRAVITATION DES KAPITALS                         |
 +-------------------------------------------------------------------------+
 
-  WÄRMELEITUNG (Intuition)            GRAVITATION (Realität des Geldes)
-  ------------------------            ---------------------------------
-  Heiß  ──────>  Kalt                 Viel Masse  <──────  Kleine Masse
-  (gleicht sich von selbst aus)       (konzentriert sich von selbst)
-
-                        LÖSUNG: INGENIEURSKUNST
-                        -----------------------
-  Nicht gegen Naturgesetze kämpfen – sondern Auftrieb konstruieren:
-  1. Eiserner Ruin-Schutz im Code (verhindert den Absturz auf null)
-  2. Intelligentes Raum-Zeit-Routing über offene Märkte
-  3. Breite Teilhabe an realer Produktivität (der Antrieb im System)
+  NATURGESETZ: GRAVITATION            INGENIEURSKUNST: AUFTRIEB
+  ------------------------            -------------------------
+  Viel Masse  <──────  Kleine Masse   Tragflächen statt Schwerkraft-Klage:
+  (Kapital konzentriert sich          1. Eiserner Ruin-Schutz im Code
+   von selbst)                        2. Raum-Zeit-Routing über Märkte
+                                      3. Breite Teilhabe an Produktivität
 ```
 
 ---
@@ -87,7 +82,7 @@ Die Komplexitätstheorie nennt dieses Phänomen **spontane Ordnung** (*Emergenz*
 Wenn wir Geld mit den Augen der Physik betrachten, müssen wir auch bei den **Grenzen** dieser Analogie absolut redlich bleiben. Drei wissenschaftliche Fakten halten unsere Architektur auf festem Boden:
 
 1. **Komplexe adaptive Systeme statt starrer Newton-Uhr:**  
-   Ein Elektron ändert seine Flugbahn nicht, nur weil ein Physiker seine Gleichung aufgeschrieben hat. **Menschen und Märkte tun genau das.** Wie der Finanzökonom **Andrew Lo** in seiner *Adaptive Markets Hypothesis* (2017) zeigte, sind Finanzmärkte keine deterministische Planetenmechanik, sondern lebende, anpassungsfähige Ökosysteme. Man kann nicht jeden einzelnen Kurs exakt vorausberechnen – **aber wie in der Thermodynamik und Strömungsmechanik lassen sich Wahrscheinlichkeiten, Risikogrenzen und Systemstabilität sehr wohl mathematisch steuern.**
+   Ein Elektron ändert seine Flugbahn nicht, nur weil ein Physiker seine Gleichung aufgeschrieben hat. **Menschen und Märkte tun genau das.** Wie der Finanzökonom **Andrew Lo** in seiner *Adaptive Markets Hypothesis* (2017) zeigte, sind Finanzmärkte keine deterministische Planetenmechanik, sondern lebende, anpassungsfähige Ökosysteme. Man kann nicht jeden einzelnen Kurs exakt vorausberechnen – **aber wie in der Strömungsmechanik lassen sich Wahrscheinlichkeiten, Risikogrenzen und Systemstabilität sehr wohl mathematisch steuern.**
 2. **Energieerhaltung (Kein Perpetuum Mobile):**  
    Ein Stromnetz verschiebt Energie genial durch Raum und Zeit, aber es *erschafft* keine Energie. Genauso gilt im Finanzsystem: Das geschickte Verschieben von Liquidität steigert die Effizienz enorm – aber die eigentliche „Sonne“, die den Kreislauf antreibt, bleibt immer die **reale Produktivität** von Menschen, Unternehmen und Maschinen.
 3. **Reserven gegen korrelierte Schocks:**  
