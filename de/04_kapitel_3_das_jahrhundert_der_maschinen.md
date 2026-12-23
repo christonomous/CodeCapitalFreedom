@@ -30,10 +30,7 @@ Eine vielbeachtete Analyse der Investmentbank **Goldman Sachs** (*The Potentiall
 Zur Fairness gehört: Dieselbe Goldman-Sachs-Studie zieht daraus eine optimistische Schlussfolgerung – die Autoren erwarten, dass das globale BIP über zehn Jahre um 7 % steigt und historische Anpassungsprozesse langfristig neue Berufe schaffen.  
 **Doch genau hier liegt der blinde Fleck des reinen Optimismus:** Selbst wenn in 15 Jahren neue Berufe entstehen, entscheidet die Übergangsphase über das Schicksal ganzer Generationen – und noch wichtiger: **Wem gehören die 7 % zusätzliches Wirtschaftswachstum?** Sie fließen nicht automatisch in höhere Löhne, sondern zuerst in die Gewinne der Unternehmen und Eigentümer, die diese KI-Modelle betreiben.
 
-Bereits 1930 prophezeite der berühmteste Ökonom des 20. Jahrhunderts, **John Maynard Keynes**, in seinem Essay *Economic Possibilities for our Grandchildren*, dass der technische Fortschritt innerhalb von hundert Jahren zu einer **15-Stunden-Arbeitswoche** führen könnte – nicht weil wir verhungern, sondern weil Maschinen die Grundbedürfnisse decken:
-
-> *„Zum ersten Mal seit seiner Erschaffung wird der Mensch vor seiner wahren, seiner ständigen Aufgabe stehen: wie er seine Freiheit von drückenden wirtschaftlichen Sorgen nutzen soll.“*  
-> — **John Maynard Keynes** (1930)
+Bereits 1930 prophezeite der berühmteste Ökonom des 20. Jahrhunderts, **John Maynard Keynes**, in seinem Essay *Economic Possibilities for our Grandchildren*, dass der technische Fortschritt innerhalb von hundert Jahren zu einer **15-Stunden-Arbeitswoche** führen könnte – nicht weil wir verhungern, sondern weil Maschinen die Grundbedürfnisse decken.
 
 Dass wir heute dennoch unter wachsendem Leistungsdruck stehen, liegt nicht an fehlender Produktivität – sondern daran, dass die Erträge der Maschinen fast ausschließlich über Kapitalbesitz verteilt werden, während die breite Mehrheit von Lohnarbeit abhängt.
 
@@ -50,7 +47,7 @@ Hier gerät unser herkömmliches Wirtschaftsmodell in eine fundamentale Spannung
 Der amerikanische Gewerkschaftsführer **Walter Reuther** brachte dieses Dilemma bereits Mitte der 1950er-Jahre bei einer Werksbesichtigung in einer berühmten Parabel auf den Punkt. Als ein Ford-Manager spöttisch auf neue, automatisierte Fertigungsmaschinen deutete und fragte, wie Reuther diese Maschinen dazu bringen wolle, Gewerkschaftsbeiträge zu zahlen, konterte Reuther:
 
 > *„Und wie wollen Sie die Maschinen dazu bringen, Ihre Autos zu kaufen?“*  
-> — **Walter Reuther**, UAW-Präsident (1954; später oft fälschlich Henry Ford zugeschrieben)
+> — **Walter Reuther**, UAW-Präsident (1954)
 
 ---
 

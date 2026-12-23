@@ -38,7 +38,8 @@ Anders als bloße Utopien beruht die Architektur dieses Buches nicht auf Wunschd
 ## 3. Die ehrliche Mathematik in Euro und Cent: Was kostet welche Freiheitsstufe?
 
 Ein ernstzunehmendes Buch schuldet seinen Lesern **echte, ungeschönte Zahlen** statt Märchenrenditen.  
-Rechnen wir mit der wissenschaftlich etablierten **nachhaltigen realen Entnahmerate von 3 bis 4 % pro Jahr** (belegt durch die *Trinity Study* sowie Norwegens 3-%-Regel, inflationsbereinigt bei einem global diversifizierten All-Weather- und Long/Short-Quant-Fundament mit 12–24 Monaten Cashpuffer – unter bewusster Einkalkulierung schwerer Krisen wie 2000, 2008 oder 2022):
+Rechnen wir mit der wissenschaftlich etablierten **nachhaltigen realen Entnahmerate von 3 bis 4 % pro Jahr** (belegt durch die *Trinity Study* sowie Norwegens 3-%-Regel, inflationsbereinigt bei einem global diversifizierten All-Weather- und Long/Short-Quant-Fundament mit 12–24 Monaten Cashpuffer – unter bewusster Einkalkulierung schwerer Krisen wie 2000, 2008 oder 2022).  
+*Wichtig zum Verständnis:* **3 bis 4 % real** bedeutet **nach Abzug der Inflation** – nicht als Gesamtrendite. Ein breit aufgestelltes Portfolio erzielt langfristig nominal rund 7–8 % pro Jahr; die 3–4 % sind die echte Kaufkraft, die Sie dauerhaft entnehmen können, während Ihre monatliche Auszahlung jedes Jahr mit der Inflation mitwächst:
 
 | Freiheitsstufe | Monatlicher realer Cashflow | Benötigter Kapitalstock (bei 4 % / 3 % Entnahme) | Wirkung im Alltag |
 | :--- | :---: | :---: | :--- |
@@ -48,7 +49,7 @@ Rechnen wir mit der wissenschaftlich etablierten **nachhaltigen realen Entnahmer
 | **Stufe 3: Grundsicherung** | **1.500 € / Monat** | **450.000 € – 600.000 €** | Vollständige finanzielle Unabhängigkeit (Basis-BGE) |
 
 ### Der Blasen- & Crash-Realitätscheck (2000 & 2008)
-Was passiert, wenn jemand am **schlechtesten möglichen Tag** startet – etwa im März 2000 auf dem Höhepunkt der Dotcom-Blase oder im September 2008 kurz vor der Lehman-Pleite?
+Was passiert, wenn jemand am **schlechtesten möglichen Tag** startet – etwa im März 2000 auf dem Höhepunkt der Dotcom-Blase oder im September 2008 kurz vor der Lehman-Pleite? Der Unterschied zeigt sich im direkten Vergleich zweier Ansätze:
 * **Blindes Buy-and-Hold in einem heißen Tech-/KI-Index:** Das Depot halbiert sich oder verliert über 70 %. Wer gleichzeitig monatlich Geld zum Leben abhebt, verkauft gezwungenermaßen am Tiefpunkt und ruiniert seinen Kapitalstock dauerhaft.
 * **Aktives Long/Short-Quant-Trading + All-Weather-Kern + 24-Monats-Cashpuffer:** Während Aktien crashen, liefern systematische Long/Short-Trendfolge-Strategien historisch genau in solchen Phasen positive Gegenrenditen (*Crisis Alpha* in 8 von 10 der schwersten historischen Krisen laut Hurst, Ooi & Pedersen, 2017), und der Cashpuffer deckt zwei volle Jahre ohne Zwangsverkauf ab. **Genau das ist der Unterschied zwischen naivem Hoffen und robuster Finanz-Ingenieurskunst.**
 

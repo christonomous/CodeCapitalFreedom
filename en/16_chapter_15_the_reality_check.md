@@ -38,7 +38,8 @@ Unlike mere utopias, the architecture of this book rests not on wishful thinking
 ## 3. The Honest Math in Dollars and Cents: What Each Stage of Freedom Costs
 
 A serious book owes its readers **real, unvarnished numbers** instead of fairy-tale yields.  
-Let us calculate with the scientifically established **sustainable real withdrawal rate of 3% to 4% per year** (supported by the *Trinity Study* and Norway's 3% rule, inflation-adjusted for a globally diversified All-Weather and Long/Short quant foundation with a 12–24 month cash buffer—explicitly factoring in severe crises like 2000, 2008, or 2022):
+Let us calculate with the scientifically established **sustainable real withdrawal rate of 3% to 4% per year** (supported by the *Trinity Study* and Norway's 3% rule, inflation-adjusted for a globally diversified All-Weather and Long/Short quant foundation with a 12–24 month cash buffer—explicitly factoring in severe crises like 2000, 2008, or 2022).  
+*Important note:* **3% to 4% real** means **after inflation**—not total nominal return. A broadly diversified portfolio historically averages roughly 7–8% nominal per year; the 3–4% is the true purchasing power you can withdraw sustainably while your monthly payout rises each year with inflation:
 
 | Stage of Freedom | Monthly Real Cash Flow | Required Capital Base (at 4% / 3% Withdrawal) | Everyday Impact |
 | :--- | :---: | :---: | :--- |
@@ -48,7 +49,7 @@ Let us calculate with the scientifically established **sustainable real withdraw
 | **Stage 3: Baseline Security** | **$1,500 / month** | **$450,000 – $600,000** | Full financial baseline independence (core UBI) |
 
 ### The Bubble & Crash Reality Check (2000 & 2008)
-What happens if someone starts on the **worst possible day**—such as March 2000 at the peak of the dot-com bubble or September 2008 right before Lehman Brothers collapsed?
+What happens if someone starts on the **worst possible day**—such as March 2000 at the peak of the dot-com bubble or September 2008 right before Lehman Brothers collapsed? The answer becomes immediately clear when we compare two approaches:
 * **Blind Buy-and-Hold in a Hot Tech/AI Index:** The portfolio gets cut in half or plunges over 70%. Anyone simultaneously withdrawing monthly living expenses is forced to sell at the bottom, permanently crippling their capital base.
 * **Active Long/Short Quant Trading + All-Weather Core + 24-Month Cash Buffer:** While stocks crash, systematic long/short trend-following strategies have historically generated positive offsetting returns during precisely such crises (*Crisis Alpha* in 8 of the 10 worst historical drawdowns per Hurst, Ooi & Pedersen, 2017), and the cash buffer covers two full years with zero forced selling. **That is the difference between naive hoping and robust financial engineering.**
 

@@ -51,10 +51,7 @@ Der britische Naturforscher Sir Francis Galton besuchte 1906 eine westenglische 
 * Die Einzelschätzungen schwankten wild zwischen extremen Ausreißern.
 * **Das verblüffende Ergebnis:** Der **Median** aller 787 Schätzungen lag bei **1.207 Pfund**, der **arithmetische Mittelwert** sogar bei **1.197 Pfund** (wie Galton kurz darauf selbst nachrechnete und Statistiker wie Kenneth Wallis später bestätigten). Das tatsächliche Schlachtgewicht des Ochsen betrug **1.198 Pfund**! Der Median lag um unter 0,8 % daneben – der Mittelwert traf bis auf ein einziges Pfund genau.
 
-Der Nobelpreisträger **Friedrich August von Hayek** beschrieb 1945 in seinem Klassiker *„The Use of Knowledge in Society“*, warum dezentrale Preissysteme jede zentrale Planungsbehörde übertreffen:
-
-> *„Das Wunder besteht darin, dass in einem Fall wie der Knappheit eines Rohstoffs – ohne dass ein Befehl erteilt wird, ohne dass mehr als vielleicht eine Handvoll Menschen die Ursache kennt – Zehntausende von Menschen, deren Identität nicht einmal durch monatelange Nachforschungen ermittelt werden könnte, dazu gebracht werden, das Material oder seine Produkte sparsamer zu verwenden; das heißt, sie bewegen sich in die richtige Richtung.“*  
-> — **Friedrich August von Hayek** (*The Use of Knowledge in Society*, 1945)
+Der Nobelpreisträger **Friedrich August von Hayek** brachte dieses Prinzip 1945 in *„The Use of Knowledge in Society“* auf den Punkt: Wenn ein Rohstoff plötzlich knapp wird, steigt sein Preis – und ohne dass eine Behörde einen einzigen Befehl erteilt, gehen Zehntausende Unternehmen und Menschen weltweit sofort sparsamer damit um. Ein einziger Preis bündelt das Wissen der gesamten Welt.
 
 ---
 

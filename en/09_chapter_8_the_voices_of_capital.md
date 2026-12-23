@@ -51,10 +51,7 @@ British naturalist Sir Francis Galton visited a West of England livestock exhibi
 * Individual guesses swung wildly between extreme outliers.
 * **The astonishing result:** The **median** of all 787 guesses was **1,207 pounds**, and the **arithmetic mean** was **1,197 pounds** (as Galton calculated shortly afterward and statisticians such as Kenneth Wallis later confirmed). The ox's actual dressed weight was **1,198 pounds**! The median was off by less than 0.8%—and the mean landed within a single pound.
 
-Nobel laureate **Friedrich August von Hayek** explained in his 1945 classic *"The Use of Knowledge in Society"* why decentralized price systems outperform any central planning bureau:
-
-> *"The marvel is that in a case like that of a scarcity of one raw material, without an order being issued, without more than perhaps a handful of people knowing the cause, tens of thousands of people whose identity could not be ascertained by months of investigation, are made to use the material or its products more sparingly; that is, they move in the right direction."*  
-> — **Friedrich August von Hayek** (*The Use of Knowledge in Society*, 1945)
+Nobel laureate **Friedrich August von Hayek** summed up this principle in his 1945 classic *"The Use of Knowledge in Society"*: when a raw material suddenly becomes scarce, its price rises—and without a single order from any central authority, tens of thousands of businesses and people around the world immediately use it more sparingly. A single price compresses the knowledge of the entire world.
 
 ---
 

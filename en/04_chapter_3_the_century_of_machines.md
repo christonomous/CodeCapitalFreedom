@@ -30,10 +30,7 @@ A widely cited analysis by investment bank **Goldman Sachs** (*The Potentially L
 To be fair, the very same Goldman Sachs report draws an optimistic conclusion—the authors expect global GDP to rise by 7% over ten years and historical adjustment mechanisms to create new jobs in the long run.  
 **Yet that is precisely the blind spot of pure optimism:** even if new professions emerge 15 years from now, the transition decides the fate of entire generations—and even more importantly: **Who owns that 7% extra economic growth?** It does not automatically flow into higher wages; first and foremost, it flows into the profits of the companies and capital owners running those AI models.
 
-Back in 1930, the most famous economist of the 20th century, **John Maynard Keynes**, predicted in his essay *Economic Possibilities for our Grandchildren* that technological progress could lead to a **15-hour workweek** within a hundred years—not because we would starve, but because machines would cover basic needs:
-
-> *"For the first time since his creation man will be faced with his real, his permanent problem—how to use his freedom from pressing economic cares."*  
-> — **John Maynard Keynes** (1930)
+Back in 1930, the most famous economist of the 20th century, **John Maynard Keynes**, predicted in his essay *Economic Possibilities for our Grandchildren* that technological progress could lead to a **15-hour workweek** within a hundred years—not because we would starve, but because machines would cover basic needs.
 
 That we still face mounting pressure today is not due to a lack of productivity—it is because the returns of machines are distributed almost exclusively through capital ownership, while the broad majority depends on wage labor.
 
@@ -50,7 +47,7 @@ Here, our conventional economic model runs into a fundamental tension:
 American labor leader **Walter Reuther** captured this dilemma in a famous parable back in the mid-1950s during a factory tour. When a Ford manager mockingly pointed at new automated assembly machines and asked how Reuther planned to collect union dues from them, Reuther shot back:
 
 > *"And how are you going to get them to buy your Fords?"*  
-> — **Walter Reuther**, UAW President (1954; later often misattributed to Henry Ford)
+> — **Walter Reuther**, UAW President (1954)
 
 ---
 

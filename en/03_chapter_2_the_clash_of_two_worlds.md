@@ -36,8 +36,7 @@ In the modern **AI era**, this equation sharpens into a **K-shaped economy**:
 Anyone who puts 100,000 to work broadly diversified at a 5% real return doubles their purchasing power through compounding in roughly 14 years—**without working a single extra hour**.  
 By contrast, anyone who only sells their own labor feels inflation, taxes, and stagnating real wages eat away their ability to save. Pure saving in a checking account can mathematically never catch up with the exponential compounding of large capital.
 
-> *"Compound interest is the eighth wonder of the world. He who understands it, earns it; he who doesn't, pays it."*  
-> — Popularly attributed to **Albert Einstein** *(not historically verified as a verbatim quote, yet mathematically undeniable)*
+> *"Compound interest is the eighth wonder of the world. He who understands it, earns it; he who doesn't, pays it."*
 
 ---
 
@@ -45,7 +44,7 @@ By contrast, anyone who only sells their own labor feels inflation, taxes, and s
 
 Theories on paper are patient. But what does this dilemma mean for someone growing up right in the middle of this reality, trying to find their place in it?
 
-Let me share my own story here—not because I think I am better than anyone, but because many of you will recognize yourselves in it.
+Let me share my own story here.
 
 Life never felt easy for me. I'm not alone in that; almost everyone out there carries their own heavy burden. I was always wired a little differently, though. School was torture for me—not because I was stupid, but because I didn't fit into a rigid mold. I was always someone who watched the world with fascination, wanting to understand how things work at their core. Eventually I dropped out of school. I wanted out into the real world, out into reality.
 
@@ -91,7 +90,7 @@ Above all, the startup had one fatal systemic design flaw: **it only worked if E
 
 The failure of Ecosis was painful, but it was the most healing lesson of my life. For more than a decade I had studied Universal Basic Income intensely—and eventually I faced an uncomfortable truth: **the way it is debated politically today, it simply does not work. Nobody is coming to save me. I have to help myself.**
 
-So I returned to what had always fascinated me: real financial markets and **active trading**. Above all, I was determined not to fall into the classic **retail trap**—that labyrinth of YouTube indicators, curve-fitted backtests, and blind gambling where almost all retail traders lose their money. I stayed awake at night studying market dynamics, risk management, and institutional quant research, and began building a genuine end-to-end **A-to-Z framework** for myself—from hypothesis and brutal stress-testing to ongoing risk control.
+So I dove deeper into what had increasingly captivated me since entering the markets through Bitcoin in 2017/2018: real financial markets and **active trading**. For the first time, I sensed that a real solution might be hidden right here—first for myself, and perhaps for many more people. Above all, I was determined not to fall into the classic **retail trap**—that labyrinth of YouTube indicators, curve-fitted backtests, and blind gambling where almost all retail traders lose their money. I stayed awake at night studying market dynamics, risk management, and institutional quant research, and began building a genuine end-to-end **A-to-Z framework** for myself—from hypothesis and brutal stress-testing to ongoing risk control.
 
 And right in the middle of that work, the **bridge** emerged between my personal self-help and my ten-year dream of basic income:
 

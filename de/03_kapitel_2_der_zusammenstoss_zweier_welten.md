@@ -36,8 +36,7 @@ In der modernen **KI-Ära** verschärft sich diese Gleichung zu einer **K-förmi
 Wer 100.000 Euro breit gestreut zu 5 % realer Rendite für sich arbeiten lässt, verdoppelt seine Kaufkraft durch den Zinseszins in gut 14 Jahren – **ohne eine einzige Arbeitsstunde**.  
 Wer hingegen ausschließlich seine eigene Arbeitszeit verkauft, spürt, wie Inflation, Abgaben und stagnierende Reallöhne seine Sparfähigkeit auffressen. Reines Sparen auf dem Girokonto kann den exponentiellen Zinseszins des Großkapitals mathematisch niemals einholen.
 
-> *„Der Zinseszins ist das achte Weltwunder. Wer ihn versteht, verdient daran; wer ihn nicht versteht, bezahlt ihn.“*  
-> — Populär zugeschrieben **Albert Einstein** *(historisch nicht als Originalzitat belegt, mathematisch dennoch unbestreitbar)*
+> *„Der Zinseszins ist das achte Weltwunder. Wer ihn versteht, verdient daran; wer ihn nicht versteht, bezahlt ihn.“*
 
 ---
 
@@ -45,7 +44,7 @@ Wer hingegen ausschließlich seine eigene Arbeitszeit verkauft, spürt, wie Infl
 
 Theorien auf Papier sind geduldig. Aber was bedeutet dieses Dilemma für einen Menschen, der mitten in dieser Realität aufwächst und versucht, seinen Platz darin zu finden?
 
-Lassen Sie mich an dieser Stelle meine eigene Geschichte erzählen – nicht weil ich mich für etwas Besseres halte, sondern weil sich viele von Ihnen darin wiedererkennen werden.
+Lassen Sie mich an dieser Stelle meine eigene Geschichte erzählen.
 
 Ich hatte es gefühlt nie leicht im Leben. Aber damit bin ich nicht allein; fast jeder Mensch da draußen trägt seine eigene, schwere Last. Ich war jedoch immer ein wenig anders gestrickt. Die Schule war eine Qual für mich – nicht weil ich dumm war, sondern weil ich in kein starres Format passte. Ich war schon immer ein Mensch, der fasziniert die Welt beobachtet, der verstehen will, wie Dinge im Kern funktionieren. Irgendwann brach ich die Schule ab. Ich wollte raus in die echte Welt, raus in die Realität.
 
@@ -91,7 +90,7 @@ Vor allem aber hatte das Startup einen fatalen systemischen Konstruktionsfehler:
 
 Das Scheitern von Ecosis war schmerzhaft, aber es war die heilsamste Lektion meines Lebens. Über ein Jahrzehnt lang hatte ich mich intensiv mit dem bedingungslosen Grundeinkommen beschäftigt – und irgendwann begriff ich schmerzhaft ehrlich: **So, wie es politisch diskutiert wird, funktioniert es nicht. Niemand wird kommen, um mich zu retten. Ich muss mir selbst helfen.**
 
-Also kehrte ich zurück zu dem, was mich schon immer fasziniert hatte: den echten Finanzmärkten und dem **aktiven Trading**. Aber ich wollte um jeden Preis verhindern, in die klassische **Retail-Trap** zu tappen – jenes Labyrinth aus YouTube-Indikatoren, geschönten Backtests und blindem Zocken, in dem fast alle Privatanleger ihr Geld verlieren. Ich saß nachts wach, studierte Marktdynamiken, Risikomanagement und institutionelle Quant-Forschung und begann, für mich selbst ein echtes, durchgängiges **A-bis-Z-Framework** zu bauen – von der Hypothese über knallharte Stresstests bis zur laufenden Risikokontrolle.
+Also tauchte ich tiefer in das ein, was mich seit meinem Einstieg über Bitcoin 2017/2018 immer stärker gepackt hatte: die echten Finanzmärkte und das **aktive Trading**. Zum ersten Mal spürte ich, dass genau hier eine reale Lösung versteckt sein könnte – zunächst für mich persönlich, vielleicht aber auch für viel mehr Menschen. Aber ich wollte um jeden Preis verhindern, in die klassische **Retail-Trap** zu tappen – jenes Labyrinth aus YouTube-Indikatoren, geschönten Backtests und blindem Zocken, in dem fast alle Privatanleger ihr Geld verlieren. Ich saß nachts wach, studierte Marktdynamiken, Risikomanagement und institutionelle Quant-Forschung und begann, für mich selbst ein echtes, durchgängiges **A-bis-Z-Framework** zu bauen – von der Hypothese über knallharte Stresstests bis zur laufenden Risikokontrolle.
 
 Und mitten in dieser Arbeit entstand die **Brücke** zwischen meiner persönlichen Selbsthilfe und meinem zehnjährigen Traum vom Grundeinkommen:
 

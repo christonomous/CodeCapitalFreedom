@@ -18,7 +18,7 @@ Open code can be written.
 Real-world proof points—from Norway's citizen fund and Alaska's dividend to Vanguard's client ownership and fair batch auctions—already prove it works.  
 And the guardrails against our own biology are in our hands.
 
-This book seeks to tear nothing down and take nothing away from anyone. It looks for a better, more open path for everyone—for workers just as much as for entrepreneurs, developers, and investors. We start today with ourselves (Bridge A), build transparent cooperative structures together (Bridge B), and thereby build the trust for long-term citizen wealth funds (Bridge C).
+This book looks for a better, more open path for everyone—for workers just as much as for entrepreneurs, developers, and investors. We start today with ourselves (Bridge A), build transparent cooperative structures together (Bridge B), and thereby build the trust for long-term citizen wealth funds (Bridge C).
 
 > **The tools of capital do not have to remain the privilege of a few institutions—**  
 > **they can become a calm, enduring foundation for the freedom of all.**

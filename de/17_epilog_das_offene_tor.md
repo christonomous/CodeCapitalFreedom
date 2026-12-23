@@ -18,7 +18,7 @@ Der offene Code ist schreibbar.
 Reale Vorbilder – von Norwegens Bürgerfonds über Alaskas Dividende bis zu Vanguards Kundenbesitz und fairen Batch-Auktionen – beweisen längst, dass es funktioniert.  
 Und die Schutzleitplanken gegen unsere eigene Biologie liegen in unserer Hand.
 
-Dieses Buch will nichts zerstören und niemandem etwas wegnehmen. Es sucht nach einem besseren, offeneren Weg für alle – für Arbeitnehmer ebenso wie für Unternehmer, Entwickler und Investoren. Wir beginnen heute bei uns selbst (Brücke A), bauen gemeinsam transparente genossenschaftliche Strukturen (Brücke B) und schaffen damit das Vertrauen für langfristige Bürger-Kapitalfonds (Brücke C).
+Dieses Buch sucht nach einem besseren, offeneren Weg für alle – für Arbeitnehmer ebenso wie für Unternehmer, Entwickler und Investoren. Wir beginnen heute bei uns selbst (Brücke A), bauen gemeinsam transparente genossenschaftliche Strukturen (Brücke B) und schaffen damit das Vertrauen für langfristige Bürger-Kapitalfonds (Brücke C).
 
 > **Die Werkzeuge des Kapitals müssen kein Privileg weniger Institutionen bleiben –**  
 > **sie können zum ruhigen, tragfähigen Fundament für die Freiheit aller werden.**
